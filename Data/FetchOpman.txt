@@ -1,0 +1,148 @@
+Created at : 27/06/2026 04:30:57
+
+UPDATE: (27/06/2026 05:00 Shift 3)
+
+*RECENT ALARM*
+CRITICAL âŒ:
+- Memory Utilization is 86%, threshold value for this monitor is 85%: Top 3 Processes:-sqlservr.exe - 15.849%;CloudEndpointService.exe - 6.387%;cyserver.exe - 3.233% | SRV-066 | Unacknowledge | 27 Jun 2026 02:39:53 AM ICT
+- Memory Utilization is 86%, threshold value for this monitor is 85%: Top 3 Processes:-ccapiserver.exe - 4.128%;cyserver.exe - 3.928%;ccapiserver.exe - 3.852% | SRV-128 | Unacknowledge | 26 Jun 2026 10:10:45 PM ICT
+- Device Down: No response from device for last 5 polls | SRV-039 | Unacknowledge | 26 Jun 2026 09:21:28 PM ICT
+- The OpManager Agent Service is not communicating with server | SRV-039 | noc.user | 26 Jun 2026 09:07:20 PM ICT
+TROUBLE ðŸŸ :
+- Memory Utilization is 80%, threshold value for this monitor is 75%: Top 3 Processes:-svchost.exe - 12.968%;svchost.exe - 6.071%;cyserver.exe - 4.046% | SRV-134 | Unacknowledge | 27 Jun 2026 04:25:57 AM ICT
+- Memory Utilization is 85%, threshold value for this monitor is 75%: Top 3 Processes:-Ssms.exe - 9.062%;cyserver.exe - 8.473%;Ssms.exe - 8.342% | SRV-096 | Unacknowledge | 27 Jun 2026 04:24:45 AM ICT
+- Memory Utilization is 83%, threshold value for this monitor is 75%: Top 3 Processes:-run-vizqlserver.exe - 15.137%;run-vizqlserver.exe - 9.686%;run-vizqlserver.exe - 9.365% | SRV-127 | noc.user | 26 Jun 2026 09:15:24 PM ICT
+ATTENTION âš ï¸:
+- Partition Details of the Device(%) for D: is 75 Percentage, threshold value for this monitor is 70 Percentage | SRV-038 | noc.user | 26 Jun 2026 09:16:59 PM ICT
+- Partition Details of the Device(%) for C: is 75 Percentage, threshold value for this monitor is 70 Percentage | SRV-127 | noc.user | 26 Jun 2026 01:06:10 PM ICT
+- Disk Utilization is 75%, threshold value for this monitor is 70% | SRV-127 | noc.user | 26 Jun 2026 09:22:05 AM ICT
+
+_________________________________________________________
+*AVAILABILITY AND HEALTH*
+PROBLEMATIC DEVICES âŒ: 50
+- 10.10.8.55 | Critical | 10.10.8.55 | Unknown | Unknown | Unknown | 0 | 156 days ago
+- 10.10.9.55 | Critical | 10.10.9.55 | Unknown | Unknown | Unknown | 0 | 156 days ago
+- SRV-003 | Trouble | 10.10.10.66 | Windows 2012 R2 | Server | Microsoft | 0 | 252 days ago
+- SRV-004 | Critical | 10.10.10.78 | Windows 2012 R2 | Server | Microsoft | 0 | 253 days ago
+- SRV-005 | Critical | 10.10.10.79 | Windows 2012 R2 | Server | Microsoft | 0 | 253 days ago
+- SRV-009 | Trouble | 10.10.10.142 | Windows 2012 R2 | Server | Microsoft | 0 | 253 days ago
+- SRV-015 | Critical | 10.10.9.42 | F5 BIG-IP VCMP GUEST | Load Balancer | F5 Networks | 62 | 1 year ago
+- SRV-023 | Critical | 10.10.11.140 | Windows 2008 R2 | Server | Microsoft | 0 | 260 days ago
+- SRV-025 | Critical | 10.10.1.143 | Windows 2012 R2 | Server | Microsoft | 0 | 302 days ago
+- SRV-028 | Critical | 10.10.11.248 | Windows 2012 R2 | Server | Microsoft | 0 | 260 days ago
+- SRV-029 | Critical | 10.10.10.13 | Windows 2012 R2 | Server | Microsoft | 0 | 253 days ago
+- SRV-031 | Trouble | 10.10.12.230 | Windows 2022 | Server | Microsoft | 0 | 253 days ago
+- SRV-032 | Critical | 10.10.11.25 | Windows 2012 R2 | Server | Microsoft | 0 | 252 days ago
+- SRV-036 | Critical | 10.10.5.7 | Windows 2022 | DomainController | Microsoft | 0 | 260 days ago
+- SRV-038 | Attention | 10.10.10.145 | Windows 2012 R2 | Server | Microsoft | 0 | 253 days ago
+- SRV-039 | Critical | 10.10.11.114 | Windows 2008 R2 | Server | Microsoft | 0 | 260 days ago
+- SRV-041 | Attention | 10.10.12.141 | Windows 2012 R2 | Server | Microsoft | 0 | 253 days ago
+- SRV-050 | Attention | 10.10.10.46 | Windows 2012 R2 | Server | Microsoft | 0 | 253 days ago
+- SRV-045 | Attention | 10.10.10.75 | Windows 2012 R2 | Server | Microsoft | 0 | 253 days ago
+- SRV-046 | Critical | 10.10.10.76 | Windows 2012 R2 | Server | Microsoft | 0 | 253 days ago
+- SRV-048 | Trouble | 10.10.11.141 | Windows 2012 R2 | Server | Microsoft | 0 | 337 days ago
+- SRV-054 | Critical | 10.10.1.145 | Windows 2022 | Server | Microsoft | 0 | 302 days ago
+- SRV-056 | Attention | 10.10.12.58 | Windows 2016 | Server | Microsoft | 0 | 252 days ago
+- SRV-057 | Critical | 10.10.12.66 | Windows 2016 | Server | Microsoft | 0 | 252 days ago
+- SRV-059 | Critical | 10.10.12.57 | Windows 2016 | Server | Microsoft | 0 | 252 days ago
+- SRV-062 | Trouble | 10.10.10.31 | Windows 2012 R2 | Server | Microsoft | 0 | 253 days ago
+- SRV-064 | Critical | 10.10.10.129 | Windows 2012 R2 | Server | Microsoft | 0 | 260 days ago
+- SRV-066 | Critical | 10.10.2.80 | Windows 2022 | Server | Microsoft | 0 | 260 days ago
+- SRV-073 | Critical | 10.10.10.236 | Windows 2016 | Server | Microsoft | 0 | 253 days ago
+- SRV-080 | Critical | 10.10.10.178 | Windows 2012 R2 | Server | Microsoft | 0 | 253 days ago
+- SRV-081 | Critical | 10.10.1.128 | Windows 2022 | Server | Microsoft | 0 | 302 days ago
+- SRV-082 | Critical | 10.10.1.129 | Windows 2022 | Server | Microsoft | 0 | 302 days ago
+- SRV-084 | Critical | 10.10.10.65 | Windows 2012 R2 | Server | Microsoft | 0 | 253 days ago
+- SRV-086 | Critical | 10.10.11.226 | Windows 2012 R2 | Server | Microsoft | 0 | 260 days ago
+- SRV-094 | Attention | 10.10.11.144 | Windows 2012 R2 | Server | Microsoft | 0 | 260 days ago
+- SRV-096 | Trouble | 10.10.10.74 | Windows 2012 R2 | Server | Microsoft | 0 | 253 days ago
+- SRV-099 | Critical | 10.10.11.41 | Windows 2012 R2 | Server | Microsoft | 0 | 252 days ago
+- SRV-100 | Critical | 10.10.10.63 | Windows 2012 R2 | Server | Microsoft | 0 | 253 days ago
+- SRV-105 | Attention | 10.10.11.59 | Windows 2012 R2 | Server | Microsoft | 0 | 252 days ago
+- SRV-106 | Trouble | 10.10.11.251 | Windows 2012 R2 | Server | Microsoft | 0 | 260 days ago
+- SRV-107 | Critical | 10.10.10.28 | Windows 2012 R2 | Server | Microsoft | 0 | 253 days ago
+- SRV-110 | Critical | 10.10.13.109 | Cisco Catalyst 8300 Series | Router | Cisco | 90 | 338 days ago
+- SRV-127 | Trouble | 10.10.11.116 | Windows 2012 R2 | Server | Microsoft | 0 | 260 days ago
+- SRV-128 | Critical | 10.10.10.152 | Windows 2012 R2 | Server | Microsoft | 0 | 253 days ago
+- SRV-129 | Critical | 10.10.1.122 | Windows 2022 | Server | Microsoft | 0 | 203 days ago
+- SRV-130 | Critical | 10.10.1.123 | Windows 2022 | Server | Microsoft | 0 | 228 days ago
+- SRV-131 | Critical | 10.10.12.95 | Windows 2016 | Server | Microsoft | 0 | 252 days ago
+- SRV-134 | Trouble | 10.10.10.5 | Windows 2016 | Server | Microsoft | 0 | 253 days ago
+- SRV-135 | Critical | 10.10.10.7 | Windows 2016 | Server | Microsoft | 0 | 253 days ago
+- SRV-137 | Critical | 10.10.11.183 | Windows 2012 R2 | Server | Microsoft | 0 | 260 days ago
+_________________________________________________________
+*Perangkat Network DRC-SITE1*
+
+CRITICAL âŒ:
+- SRV-015
+
+*Devices Availability* âœ…
+*CPU Utilization* âœ…
+*Perangkat Network DC-SITE2* âœ…
+_________________________________________________________
+*SERVER WINDOWS*
+
+CRITICAL âŒ:
+- SRV-004
+- SRV-005
+- SRV-025
+- SRV-028
+- SRV-029
+- SRV-046
+- SRV-137
+- SRV-054
+- SRV-057
+- SRV-059
+- SRV-066
+- SRV-064
+- SRV-073
+- SRV-084
+- SRV-086
+- SRV-099
+- SRV-100
+- SRV-107
+- SRV-131
+- SRV-128
+- SRV-135
+- SRV-036
+- SRV-032
+- SRV-023
+- SRV-039
+- SRV-080
+- SRV-081
+- SRV-082
+TROUBLE ðŸŸ :
+- SRV-003
+- SRV-134
+- SRV-009
+- SRV-031
+- SRV-048
+- SRV-062
+- SRV-096
+- SRV-106
+- SRV-127
+ATTENTION âš ï¸:
+- SRV-041
+- SRV-050
+- SRV-045
+- SRV-038
+- SRV-056
+- SRV-105
+- SRV-094
+_________________________________________________________
+*Memory Utilization*
+
+CRITICAL âŒ:
+- SRV-064
+- SRV-004
+- SRV-007
+- SRV-066
+- SRV-128
+- SRV-096
+- SRV-127
+- SRV-106
+- SRV-134
+
+ATTENTION âš ï¸:
+- SRV-009
+

@@ -1,0 +1,6 @@
+{
+  "Name": "FRv2.0",
+  "ProjectType": "Process",
+  "Description": "COMPLETE GRAFANA + OPMANAGER+PRTG (UNDER CONSTRUCTION)",
+  "MainFile": "Main.xaml"
+}

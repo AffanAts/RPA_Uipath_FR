@@ -1,0 +1,542 @@
+*VM Overall Availability (1) - Last 4 Hours* âœ…
+*VM Overall Availability (2) - Last 4 Hours* âœ…
+*VM Overall Availability (3) - Last 4 Hours* âœ…
+*VM Overall Availability (4) - Last 4 Hours* âœ…
+*VM Overall Availability (5) - Last 4 Hours* âœ…
+*VM Overall Availability (6) - Last 4 Hours* âœ…
+*VM Overall Availability (7) - Last 4 Hours* âœ…
+*VM Overall Availability (8) - Last 4 Hours* âœ…
+*VM Overall Availability (9) - Last 4 Hours* âœ…
+*VM Overall Availability (10) - Last 4 Hours* âœ…
+*VM Overall Availability (11) - Last 4 Hours* âœ…
+*VM Overall Availability (12) - Last 4 Hours* âœ…
+*VM Overall Availability (13) - Last 4 Hours* âœ…
+*VM Overall Availability (14) - Last 4 Hours* âœ…
+*VM Overall Availability (15) - Last 4 Hours* âœ…
+*VM Overall Availability (16) - Last 4 Hours* âœ…
+*VM Overall Availability (17) - Last 4 Hours* âœ…
+*VM Overall Availability (18) - Last 4 Hours* âœ…
+*VM Overall Availability (19) - Last 4 Hours* âœ…
+*VM Overall Availability (20) - Last 4 Hours* âœ…
+*VM Overall Availability (21) - Last 4 Hours* âœ…
+*VM Overall Availability (22) - Last 4 Hours* âœ…
+
+-----RESPONSE TIME------ 
+*Response Time - Last 4 Hours* 
+There are several response time more than 500ms on IPs :
+- 10.10.0.1
+- 10.10.0.25
+- 10.10.0.26
+- 10.10.1.167
+- 10.10.2.102
+- 10.10.2.106
+- 10.10.3.37
+- 10.10.1.132
+- 10.10.1.44
+- 10.10.2.94
+- 10.10.3.2
+
+-----PACKET LOSS (MAX 50 DATA)------ 
+*Packet Loss - Last 4 Hours* 
+There are several packet loss more than 10% on IPs :
+- 10.10.0.1
+- 10.10.0.2
+- 10.10.0.25
+- 10.10.0.29
+- 10.10.0.3
+- 10.10.0.30
+- 10.10.0.31
+- 10.10.0.32
+- 10.10.0.35
+- 10.10.1.1
+- 10.10.1.110
+- 10.10.1.120
+- 10.10.1.126
+- 10.10.1.127
+- 10.10.1.13
+- 10.10.1.130
+- 10.10.1.131
+- 10.10.1.14
+- 10.10.1.144
+- 10.10.1.163
+- 10.10.1.164
+- 10.10.1.165
+- 10.10.1.166
+- 10.10.1.167
+- 10.10.1.168
+- 10.10.1.169
+- 10.10.1.170
+- 10.10.1.171
+- 10.10.1.172
+- 10.10.1.175
+- 10.10.1.176
+- 10.10.1.177
+- 10.10.1.178
+- 10.10.1.179
+- 10.10.1.186
+- 10.10.1.187
+- 10.10.1.194
+- 10.10.1.200
+- 10.10.1.22
+- 10.10.1.35
+- 10.10.1.39
+- 10.10.1.4
+- 10.10.1.49
+- 10.10.1.5
+- 10.10.1.59
+- 10.10.1.68
+- 10.10.1.71
+- 10.10.1.80
+- 10.10.1.81
+- 10.10.1.82
+... and others (Limited to 50 IP)
+
+-----OVERALL CPU------ 
+*VM Overall CPU Usage - Last 4 Hours* 
+
+High CPU usage > 70%:
+- 10.10.1.164
+- 10.10.1.171
+- 10.10.1.172
+- 10.10.1.175
+- 10.10.1.179
+- 10.10.1.180
+- 10.10.1.186
+- 10.10.1.48
+- 10.10.3.61
+- 10.10.2.50:10100
+- 10.10.2.50
+- 10.10.3.39
+- 10.10.3.40
+- 10.10.3.44
+- 10.10.3.45
+- 10.10.3.62
+- 10.10.3.64
+No Data Glitch:
+- 10.10.0.29
+- 10.10.0.2
+- 10.10.0.30
+- 10.10.0.31
+- 10.10.0.32
+- 10.10.0.35
+- 10.10.0.3
+- 10.10.1.100
+- 10.10.1.110
+- 10.10.1.120
+- 10.10.1.131
+- 10.10.1.13
+- 10.10.1.14
+- 10.10.1.153
+- 10.10.1.163
+- 10.10.1.164
+- 10.10.1.165
+- 10.10.1.166
+- 10.10.1.167
+- 10.10.1.168
+- 10.10.1.169
+- 10.10.1.16
+- 10.10.1.170
+- 10.10.1.171
+- 10.10.1.172
+- 10.10.1.175
+- 10.10.1.176
+- 10.10.1.177
+- 10.10.1.178
+- 10.10.1.179
+- 10.10.1.180
+- 10.10.1.186
+- 10.10.1.187
+- 10.10.1.193
+- 10.10.1.194
+- 10.10.1.200
+- 10.10.1.211
+- 10.10.1.212
+- 10.10.1.213
+- 10.10.1.214
+- 10.10.1.215
+- 10.10.1.216
+- 10.10.1.22
+- 10.10.1.23
+- 10.10.1.35
+- 10.10.1.39
+- 10.10.1.40
+- 10.10.1.48
+- 10.10.1.59
+- 10.10.1.68
+- 10.10.1.69
+- 10.10.1.71
+- 10.10.1.80
+- 10.10.1.81
+- 10.10.1.82
+- 10.10.1.83
+- 10.10.1.87
+- 10.10.1.8
+- 10.10.1.98
+- 10.10.1.99
+- 10.10.1.9
+- 10.10.4.2
+- 10.10.4.3
+- 10.10.4.4
+- 10.10.4.5
+- 10.10.4.6
+- 10.10.2.100
+- 10.10.2.102
+- 10.10.2.103
+- 10.10.2.105
+- 10.10.2.106
+- 10.10.2.107
+- 10.10.2.113
+- 10.10.2.12
+- 10.10.2.13
+- 10.10.2.158
+- 10.10.2.15
+- 10.10.2.18
+- 10.10.2.22
+- 10.10.2.2
+- 10.10.2.34
+- 10.10.2.36
+- 10.10.2.3
+- 10.10.2.46
+- 10.10.2.66
+- 10.10.2.6
+- 10.10.2.76
+- 10.10.2.77
+- 10.10.2.7
+- 10.10.2.82
+- 10.10.2.85
+- 10.10.2.87
+- 10.10.2.8
+- 10.10.2.90
+- 10.10.2.97
+- 10.10.5.14
+- 10.10.5.2
+- 10.10.3.10
+- 10.10.3.13
+- 10.10.3.15
+- 10.10.3.16
+- 10.10.3.18
+- 10.10.3.19
+- 10.10.3.21
+- 10.10.3.22
+- 10.10.3.23
+- 10.10.3.25
+- 10.10.3.36
+- 10.10.3.37
+- 10.10.3.38
+- 10.10.3.39
+- 10.10.3.40
+- 10.10.3.44
+- 10.10.3.45
+- 10.10.3.50
+- 10.10.3.54
+- 10.10.3.60
+- 10.10.3.61
+- 10.10.3.62
+- 10.10.3.63
+- 10.10.3.64
+- 10.10.3.6
+- 10.10.3.76
+- 10.10.3.7
+- 10.10.6.2
+- 10.10.6.3
+- 10.10.0.24
+- 10.10.0.29
+- 10.10.0.30
+- 10.10.0.31
+- 10.10.0.32
+- 10.10.0.35
+- 10.10.1.105
+- 10.10.1.106
+- 10.10.1.10
+- 10.10.1.118
+- 10.10.1.11
+- 10.10.1.124
+- 10.10.1.125
+- 10.10.1.12
+- 10.10.1.132
+- 10.10.1.147
+- 10.10.1.159
+- 10.10.1.162
+- 10.10.1.163
+- 10.10.1.164
+- 10.10.1.165
+- 10.10.1.166
+- 10.10.1.167
+- 10.10.1.168
+- 10.10.1.169
+- 10.10.1.170
+- 10.10.1.171
+- 10.10.1.172
+- 10.10.1.175
+- 10.10.1.176
+- 10.10.1.177
+- 10.10.1.178
+- 10.10.1.179
+- 10.10.1.17
+- 10.10.1.180
+- 10.10.1.186
+- 10.10.1.187
+- 10.10.1.193
+- 10.10.1.194
+- 10.10.1.19
+- 10.10.1.204
+- 10.10.1.20
+- 10.10.1.211
+- 10.10.1.212
+- 10.10.1.213
+- 10.10.1.215
+- 10.10.1.216
+- 10.10.1.222
+- 10.10.1.27
+- 10.10.1.42
+- 10.10.1.43
+- 10.10.1.44
+- 10.10.1.45
+- 10.10.1.50
+- 10.10.1.51
+- 10.10.1.55
+- 10.10.1.84
+- 10.10.4.2
+- 10.10.4.3
+- 10.10.4.4
+- 10.10.4.5
+- 10.10.4.6
+- 10.10.2.101
+- 10.10.2.102
+- 10.10.2.103
+- 10.10.2.105
+- 10.10.2.106
+- 10.10.2.107
+- 10.10.2.10
+- 10.10.2.113
+- 10.10.2.11
+- 10.10.2.14
+- 10.10.2.24
+- 10.10.2.41
+- 10.10.2.50:10100
+- 10.10.2.50
+- 10.10.2.73
+- 10.10.2.89
+- 10.10.2.91
+- 10.10.5.11
+- 10.10.5.14
+- 10.10.7.12
+- 10.10.7.8
+- 10.10.3.2
+- 10.10.3.39
+- 10.10.3.3
+- 10.10.3.40
+- 10.10.3.44
+- 10.10.3.45
+- 10.10.3.4
+- 10.10.3.5
+- 10.10.3.61
+- 10.10.3.62
+- 10.10.3.63
+- 10.10.3.64
+- 10.10.3.73
+- 10.10.6.3
+
+
+-----OVERALL MEMORY------ 
+*VM Overall Memory Usage - Last 4 Hours*  
+
+High Memory > 70%:
+- 10.10.1.9
+- 10.10.2.6
+- 10.10.2.7
+- 10.10.2.8
+- 10.10.2.97
+- 10.10.3.50
+No Data Glitch:
+- 10.10.1.8
+- 10.10.4.4
+- 10.10.4.5
+- 10.10.2.113
+- 10.10.6.2
+- 10.10.4.3
+- 10.10.3.39
+- 10.10.3.40
+- 10.10.3.44
+- 10.10.3.45
+
+
+----HISTORICAL CPU-----
+*Historical CPU Usage (1) - Last 4 Hours* 
+Glitch no data :
+- All IP
+*Historical CPU Usage (2) - Last 4 Hours* 
+Glitch no data :
+- All IP
+*Historical CPU Usage (3) - Last 4 Hours* 
+High CPU usage > 70% :
+- 10.10.1.171
+- 10.10.1.172
+- 10.10.1.179
+Glitch no data :
+- All IP
+*Historical CPU Usage (4) - Last 4 Hours* 
+Glitch no data :
+- All IP
+*Historical CPU Usage (5) - Last 4 Hours* 
+High CPU usage > 70% :
+- 10.10.1.48
+Glitch no data :
+- All IP
+*Historical CPU Usage (6) - Last 4 Hours* 
+Glitch no data :
+- All IP
+*Historical CPU Usage (7) - Last 4 Hours* 
+Glitch no data :
+- All IP
+*Historical CPU Usage (8) - Last 4 Hours* 
+Glitch no data :
+- All IP
+*Historical CPU Usage (9) - Last 4 Hours* 
+Glitch no data :
+- All IP
+*Historical CPU Usage (10) - Last 4 Hours* 
+Glitch no data :
+- All IP
+*Historical CPU Usage (11) - Last 4 Hours* 
+Glitch no data :
+- All IP
+*Historical CPU Usage (12) - Last 4 Hours* 
+High CPU usage > 70% :
+- 10.10.3.61
+Glitch no data :
+- All IP
+*Historical CPU Usage (13) - Last 4 Hours* 
+Glitch no data :
+- All IP
+*Historical CPU Usage (14) - Last 4 Hours* 
+Glitch no data :
+- All IP
+*Historical CPU Usage (15) - Last 4 Hours* 
+Glitch no data :
+- All IP
+*Historical CPU Usage (16) - Last 4 Hours* 
+Glitch no data :
+- All IP
+*Historical CPU Usage (17) - Last 4 Hours* 
+Glitch no data :
+- All IP
+*Historical CPU Usage (18) - Last 4 Hours* 
+Glitch no data :
+- All IP
+*Historical CPU Usage (19) - Last 4 Hours* 
+Glitch no data :
+- All IP
+*Historical CPU Usage (20) - Last 4 Hours* 
+Glitch no data :
+- All IP
+*Historical CPU Usage (21) - Last 4 Hours* 
+High CPU usage > 70% :
+- 10.10.2.50:10100
+- 10.10.2.50
+Glitch no data :
+- All IP
+*Historical CPU Usage (22) - Last 4 Hours* 
+High CPU usage > 70% :
+- 10.10.3.39
+- 10.10.3.40
+- 10.10.3.44
+- 10.10.3.45
+Glitch no data :
+- All IP
+*Historical CPU Usage (23) - Last 4 Hours* 
+Glitch no data :
+- All IP
+
+----HISTORICAL MEMORY-----
+*Historical Memory Usage (1) - Last 4 Hours* âœ…
+*Historical Memory Usage (2) - Last 4 Hours* âœ…
+*Historical Memory Usage (3) - Last 4 Hours* âœ…
+*Historical Memory Usage (4) - Last 4 Hours* âœ…
+*Historical Memory Usage (5) - Last 4 Hours* âœ…
+*Historical Memory Usage (6) - Last 4 Hours* âœ…
+*Historical Memory Usage (7) - Last 4 Hours* 
+High Memory usage > 70% :
+- 10.10.1.9
+Glitch no data :
+- 10.10.4.4
+- 10.10.4.5
+*Historical Memory Usage (8) - Last 4 Hours* âœ…
+*Historical Memory Usage (9) - Last 4 Hours* 
+High Memory usage > 70% :
+- 10.10.2.6
+- 10.10.2.7
+*Historical Memory Usage (10) - Last 4 Hours* 
+High Memory usage > 70% :
+- 10.10.2.8
+- 10.10.2.97
+*Historical Memory Usage (11) - Last 4 Hours* âœ…
+*Historical Memory Usage (12) - Last 4 Hours* 
+High Memory usage > 70% :
+- 10.10.3.50
+*Historical Memory Usage (13) - Last 4 Hours* 
+Glitch no data :
+- 10.10.6.2
+*Historical Memory Usage (14) - Last 4 Hours* âœ…
+*Historical Memory Usage (15) - Last 4 Hours* âœ…
+*Historical Memory Usage (16) - Last 4 Hours* âœ…
+*Historical Memory Usage (17) - Last 4 Hours* âœ…
+*Historical Memory Usage (18) - Last 4 Hours* âœ…
+*Historical Memory Usage (19) - Last 4 Hours* 
+Glitch no data :
+- 10.10.4.3
+*Historical Memory Usage (20) - Last 4 Hours* âœ…
+*Historical Memory Usage (21) - Last 4 Hours* âœ…
+*Historical Memory Usage (22) - Last 4 Hours* 
+Glitch no data :
+- 10.10.3.39
+- 10.10.3.45
+*Historical Memory Usage (23) - Last 4 Hours* âœ…
+
+----ALL APP-LEVEL-----
+*VM Monitoring - App-Level - API Management (WSO2) - Last 4 Hours*
+
+CPU usage âš ï¸
+```âž No Data Glitch```
+- 10.10.2.77
+- 10.10.1.27
+- 10.10.2.73
+Memory usage âœ…
+
+*VM Monitoring - App-Level - CMS - Last 4 Hours*
+
+CPU usage âœ…
+Memory usage âœ…
+
+*VM Monitoring - App-Level - APPLINK - Last 4 Hours*
+
+CPU usage âš ï¸
+```âž No Data Glitch```
+- 10.10.1.13
+- 10.10.1.14
+- 10.10.1.16
+- 10.10.1.22
+- 10.10.1.23
+- 10.10.1.80
+- 10.10.1.81
+- 10.10.1.82
+- 10.10.1.83
+- 10.10.1.98
+- 10.10.2.12
+- 10.10.2.13
+- 10.10.2.15
+- 10.10.2.2
+Memory usage âœ…
+
+*VM Monitoring - App-Level - PCE - Last 4 Hours*
+
+CPU usage âš ï¸
+```âž more than 60%```
+- 10.10.2.50
+```âž No Data Glitch```
+- 10.10.1.50
+- 10.10.1.51
+- 10.10.2.50
+Memory usage âš ï¸
+```âž more than 60%```
+- 10.10.2.50

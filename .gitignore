@@ -1,0 +1,29 @@
+# ── Claude Code local settings ──
+.claude/
+
+# ── UiPath Studio cache & metadata internal (auto-generated) ──
+.local/
+.settings/
+.objects/
+.storage/
+.screenshots/
+.tmh/
+.project/
+.templates/
+.entities/
+.autopilot/
+
+# ── Output sementara workflow ──
+# Screenshot dashboard hasil run (berisi data live) — jangan commit
+Data/*.png
+Data/*.jpg
+Data/*.jpeg
+
+# ── File build / publish ──
+*.nupkg
+.local/install/
+
+# ── OS / editor ──
+Thumbs.db
+.DS_Store
+*.tmp

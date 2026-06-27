@@ -1,0 +1,45 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "67993984-fc56-4adb-b0ee-be6304668100",
+      "type": "process"
+    },
+    {
+      "filePath": "01_Grafana\\MainGrafana.xaml",
+      "uniqueId": "93c2ef93-ec9f-41bc-8a1c-a52b00922863",
+      "type": "process"
+    },
+    {
+      "filePath": "02_OPManager\\MainOPManager.xaml",
+      "uniqueId": "3b794917-664b-4891-b0cc-922c569bf288",
+      "type": "process"
+    },
+    {
+      "filePath": "03_PRTG\\PRTG_SDWAN_Monitor_fixed (2).xaml",
+      "uniqueId": "7f1569a3-7dce-4360-afc2-b1f08f776093",
+      "type": "process"
+    },
+    {
+      "filePath": "02_OPManager\\Screenshot.xaml",
+      "uniqueId": "725a1990-0bc6-44c1-a236-074fab890104",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "in_uiBrowserOpManager": {
+            "type": "object"
+          },
+          "in_WidgetName": {
+            "type": "string"
+          },
+          "in_Timestamp": {
+            "type": "string"
+          }
+        },
+        "required": []
+      }
+    }
+  ]
+}

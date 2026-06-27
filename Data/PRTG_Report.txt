@@ -1,0 +1,11 @@
+*SDWAN Monitoring Demo Bank*
+
+INTERNET
+Up: 231
+Down: 1
+Paused: 5
+
+MPLS
+Up: 222
+Down: 0
+Paused: 6

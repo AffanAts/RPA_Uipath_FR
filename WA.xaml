@@ -1,0 +1,693 @@
+﻿<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:sc="clr-namespace:System.ComponentModel;assembly=System.ComponentModel.TypeConverter" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd2="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.Platform</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.CodedWorkflows</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="821,9396" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="str_Caption" />
+      <Variable x:TypeArguments="x:String" Name="str_Part2" />
+      <Variable x:TypeArguments="x:String" Name="str_Part1" />
+      <Variable x:TypeArguments="x:String" Name="str_FullReport" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_Mapping" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_FinalQueue" />
+      <Variable x:TypeArguments="x:String" Name="str_ImagePath" />
+      <Variable x:TypeArguments="x:String" Name="str_Part3" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence sap:VirtualizedContainerService.HintSize="610,9373" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <ui:ReadTextFile File="{x:Null}" Content="[str_Part1]" ContinueOnError="{x:Null}" DisplayName="Read Text File" Encoding="{x:Null}" FileName="[LocalResource.FromPath(&quot;Data\FetchOpman.txt&quot;).LocalPath]" sap:VirtualizedContainerService.HintSize="576,152" sap2010:WorkflowViewState.IdRef="ReadTextFile_1" Result="{x:Null}">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </ui:ReadTextFile>
+      <ui:ReadTextFile File="{x:Null}" Content="[str_Part2]" ContinueOnError="{x:Null}" DisplayName="Read Text File" Encoding="{x:Null}" FileName="[LocalResource.FromPath(&quot;Data\\FetchData.txt&quot;).LocalPath]" sap:VirtualizedContainerService.HintSize="576,57" sap2010:WorkflowViewState.IdRef="ReadTextFile_2" Result="{x:Null}">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </ui:ReadTextFile>
+      <ui:ReadTextFile File="{x:Null}" Content="[str_Part3]" ContinueOnError="{x:Null}" DisplayName="Read Text File" Encoding="{x:Null}" FileName="[LocalResource.FromPath(&quot;Data\\PRTG_Report.txt&quot;).LocalPath]" sap:VirtualizedContainerService.HintSize="576,57" sap2010:WorkflowViewState.IdRef="ReadTextFile_3" Result="{x:Null}">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </ui:ReadTextFile>
+      <Assign sap:VirtualizedContainerService.HintSize="576,175" sap2010:WorkflowViewState.IdRef="Assign_1">
+        <Assign.To>
+          <OutArgument x:TypeArguments="x:String">[str_FullReport]</OutArgument>
+        </Assign.To>
+        <Assign.Value>
+          <InArgument x:TypeArguments="x:String">[str_Part1 + Environment.NewLine + str_Part2 + Environment.NewLine + str_Part3]</InArgument>
+        </Assign.Value>
+      </Assign>
+      <ui:ReadRange AddHeaders="True" DataTable="[dt_Mapping]" DisplayName="Read Range Workbook" sap:VirtualizedContainerService.HintSize="576,120" sap2010:WorkflowViewState.IdRef="ReadRange_2" Password="{x:Null}" Range="A1:C100" SheetName="Sheet1" WorkbookPath="Mapping.xlsx" WorkbookPathResource="{x:Null}" />
+      <ui:BuildDataTable DataTable="[dt_FinalQueue]" DisplayName="Build Data Table" sap:VirtualizedContainerService.HintSize="576,92" sap2010:WorkflowViewState.IdRef="BuildDataTable_1" TableInfo="&lt;NewDataSet&gt;&#xA;  &lt;xs:schema id=&quot;NewDataSet&quot; xmlns=&quot;&quot; xmlns:xs=&quot;http://www.w3.org/2001/XMLSchema&quot; xmlns:msdata=&quot;urn:schemas-microsoft-com:xml-msdata&quot;&gt;&#xA;    &lt;xs:element name=&quot;NewDataSet&quot; msdata:IsDataSet=&quot;true&quot; msdata:MainDataTable=&quot;TableName&quot; msdata:UseCurrentLocale=&quot;true&quot;&gt;&#xA;      &lt;xs:complexType&gt;&#xA;        &lt;xs:choice minOccurs=&quot;0&quot; maxOccurs=&quot;unbounded&quot;&gt;&#xA;          &lt;xs:element name=&quot;TableName&quot;&gt;&#xA;            &lt;xs:complexType&gt;&#xA;              &lt;xs:sequence&gt;&#xA;                &lt;xs:element name=&quot;ImagePath&quot; msdata:Caption=&quot;&quot; minOccurs=&quot;0&quot;&gt;&#xA;                  &lt;xs:simpleType&gt;&#xA;                    &lt;xs:restriction base=&quot;xs:string&quot;&gt;&#xA;                      &lt;xs:maxLength value=&quot;500&quot; /&gt;&#xA;                    &lt;/xs:restriction&gt;&#xA;                  &lt;/xs:simpleType&gt;&#xA;                &lt;/xs:element&gt;&#xA;                &lt;xs:element name=&quot;Caption&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;              &lt;/xs:sequence&gt;&#xA;            &lt;/xs:complexType&gt;&#xA;          &lt;/xs:element&gt;&#xA;        &lt;/xs:choice&gt;&#xA;      &lt;/xs:complexType&gt;&#xA;    &lt;/xs:element&gt;&#xA;  &lt;/xs:schema&gt;&#xA;&lt;/NewDataSet&gt;" />
+      <Assign sap:VirtualizedContainerService.HintSize="576,175" sap2010:WorkflowViewState.IdRef="Assign_6">
+        <Assign.To>
+          <OutArgument x:TypeArguments="sd:DataTable">[dt_Mapping]</OutArgument>
+        </Assign.To>
+        <Assign.Value>
+          <InArgument x:TypeArguments="sd:DataTable">[dt_Mapping.Copy()]</InArgument>
+        </Assign.Value>
+      </Assign>
+      <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dt_Mapping]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="576,1509" sap2010:WorkflowViewState.IdRef="ForEachRow_1" MaxIterations="{x:Null}" Values="{x:Null}">
+        <ui:ForEachRow.Body>
+          <ActivityAction x:TypeArguments="sd:DataRow">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="522,1143" sap2010:WorkflowViewState.IdRef="Sequence_6">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <If Condition="[Not CurrentRow(&quot;ImageName&quot;).ToString.Trim.Equals(&quot;&quot;)]" sap:VirtualizedContainerService.HintSize="488,1083" sap2010:WorkflowViewState.IdRef="If_2">
+                <If.Then>
+                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="486,863" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <If Condition="[CurrentRow(&quot;HeaderEnd&quot;).ToString.Trim = &quot;[END]&quot;]" sap:VirtualizedContainerService.HintSize="452,591" sap2010:WorkflowViewState.IdRef="If_1">
+                      <If.Then>
+                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,226" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Assign sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="Assign_3">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="x:String">[str_Caption]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="x:String">[If(System.Text.RegularExpressions.Regex.Match(str_FullReport, "(?i)(?&lt;=" + System.Text.RegularExpressions.Regex.Escape(CurrentRow("HeaderStart").ToString.Trim) + ")([\s\S]*)").Value.Trim().StartsWith("âœ…"), CurrentRow("HeaderStart").ToString.Trim + " âœ…", CurrentRow("HeaderStart").ToString.Trim + If(CurrentRow("HeaderStart").ToString.Contains("UPDATE"), " ", Environment.NewLine) + System.Text.RegularExpressions.Regex.Match(str_FullReport, "(?i)(?&lt;=" + System.Text.RegularExpressions.Regex.Escape(CurrentRow("HeaderStart").ToString.Trim) + ")([\s\S]*)").Value.Trim())]</InArgument>
+                            </Assign.Value>
+                          </Assign>
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,226" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Assign sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="Assign_10">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="x:String">[str_Caption]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="x:String">[If(System.Text.RegularExpressions.Regex.Match(str_FullReport, "(?i)(?&lt;=" + System.Text.RegularExpressions.Regex.Escape(CurrentRow("HeaderStart").ToString.Trim) + ")([\s\S]*?)(?=" + System.Text.RegularExpressions.Regex.Escape(CurrentRow("HeaderEnd").ToString.Trim) + ")").Value.TrimEnd("_"c).Trim().StartsWith("âœ…"), CurrentRow("HeaderStart").ToString.Trim + " âœ…", CurrentRow("HeaderStart").ToString.Trim + If(CurrentRow("HeaderStart").ToString.Contains("UPDATE"), " ", Environment.NewLine) + System.Text.RegularExpressions.Regex.Match(str_FullReport, "(?i)(?&lt;=" + System.Text.RegularExpressions.Regex.Escape(CurrentRow("HeaderStart").ToString.Trim) + ")([\s\S]*?)(?=" + System.Text.RegularExpressions.Regex.Escape(CurrentRow("HeaderEnd").ToString.Trim) + ")").Value.TrimEnd("_"c).Trim())]</InArgument>
+                            </Assign.Value>
+                          </Assign>
+                        </Sequence>
+                      </If.Else>
+                    </If>
+                    <ui:AddDataRow ArrayRow="[New Object() { &quot;Data\&quot; + CurrentRow(&quot;ImageName&quot;).ToString, str_Caption }]" DataRow="{x:Null}" DataTable="[dt_FinalQueue]" DisplayName="Add Data Row" sap:VirtualizedContainerService.HintSize="452,212" sap2010:WorkflowViewState.IdRef="AddDataRow_1" />
+                  </Sequence>
+                </If.Then>
+                <If.Else>
+                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="486,90" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </Sequence>
+                </If.Else>
+              </If>
+            </Sequence>
+          </ActivityAction>
+        </ui:ForEachRow.Body>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </ui:ForEachRow>
+      <uix:NApplicationCard AttachMode="ByInstance" CloseMode="{x:Null}" ConnectionId="{x:Null}" ContinueOnError="{x:Null}" DisplayName="WhatsApp" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="576,6953" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InUiElement="{x:Null}" IsIncognito="{x:Null}" OpenMode="{x:Null}" OutUiElement="{x:Null}" ScopeGuid="3e971a4b-2cda-48f4-a5a5-1705381bb3b4" Timeout="{x:Null}" UserDataFolderMode="{x:Null}" UserDataFolderPath="{x:Null}" Version="V2" WebDriverMode="{x:Null}">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="574,5660" sap2010:WorkflowViewState.IdRef="Sequence_4">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <uix:NClick ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickType="Single" ContinueOnError="{x:Null}" CursorMotionType="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Click 'Icon(2)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="540,1312" sap2010:WorkflowViewState.IdRef="NClick_17" InUiElement="{x:Null}" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" OutUiElement="{x:Null}" ScopeIdentifier="3e971a4b-2cda-48f4-a5a5-1705381bb3b4" Timeout="{x:Null}" UnblockInput="{x:Null}" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable BrowserURL="web.whatsapp.com" CVScreenId="640db98e-904b-4c90-9493-eed2a0fed1db" ContentHash="kSKy-4fEBU-gmszU--oS9A" CvElementArea="490, 180, 37, 37" CvType="Icon" DesignTimeRectangle="493, 189, 32, 19" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;header&amp;gt;header&amp;gt;div&amp;gt;span&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;div&amp;gt;button&amp;gt;div&amp;gt;div' parentid='app' tag='DIV' /&gt;" Guid="f7b742a0-b033-4027-b3f2-4afce2f3dc19" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACQAAAAXCAYAAABj7u2bAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHFSURBVEhLzZY/T8JAGIeZQUyVYikWSgOLMYhGkEkxMeimoIAJQ4caP4GDGxvxK6ghcdFRJxK36jd7zZ1eU/pee+VPI8OTNJe79/ek7/V6sQ1FAR5qYwuMsQnG981iGZu0tjePEfMOEDK1UjQyjLFJM7y5vkL5lw4usmBIhjeXK6TdHaPFUUGyvPkTQrRVnIVR4m3dhFBu0EQLcm89kOqF2TgqQvbhDNWcqD9o8oWUwiYYtoUXjC4hHo/PhTo8RXUdbItmI6FsZx9P/kPuVlDINMjXu6imG5KNhHjtYuifJiR1GQUxpKoO0mERjTtCvQqq6cbdNkdI9KmnrnZQEEN7boH2eIHGwwq5jwBHSHQQ8oTom6kX6MbPv3Z/N3JVR/NEQiQbC3E2dJDQaklBcxgrWmo6IduaX4iQapchfXsA+kcf9Pc+fV4/30bzZhMStaxdRkEMbdQG7amFxh2hrkCI17J5NnXaqgUKi94Qd1MHffZUqOMvJEJ0DnE/+6CDkZC5b6CgsKiDE1TPDfdg9Pt1ONgWfUsJKYkC/UisJUHu74Hxxannqsv9dYRpWxT4/lwJS3f9ICzVBY0hOgIWQegrLOE/L/k/4bXj8hsHUMEAAAAASUVORK5CYII=" InformativeScreenshot="51f50d79a6772fb7f0a2f012d828349f.jpg" Reference="nygsrLDHckeuTLba4uJazA/Wc3gVt_6gUK6KoEtsmOycw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='WhatsApp' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset X="5" />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NClick.Target>
+                <uix:NClick.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="Verification target" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Target>
+                      <uix:TargetAnchorable BrowserURL="web.whatsapp.com" CVScreenId="d11fa1da-4a8b-4de4-b3c2-b10aa182d918" ContentHash="BUnU-LsmNkmiGyQ6hHA2Mg" CvTextArea="132, 340, 75, 13" CvTextArgument="New contact" CvType="Text" DesignTimeRectangle="134, 338, 376, 19" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='New contact ' parentid='app' tag='SPAN' /&gt;" Guid="9102e96d-2aee-4467-928e-2989ce9a6faa" InformativeScreenshot="af31bab5a6052ae243dd03f8a853ae9e.jpg" Reference="nygsrLDHckeuTLba4uJazA/F_1_jzZmrEK_-di-AZmzHw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='WhatsApp' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:VerifyExecutionOptions.Target>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NClick.VerifyOptions>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </uix:NClick>
+              <uix:NTypeInto ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickBeforeMode="Single" ClipboardMode="Never" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DeselectAfter="{x:Null}" DisplayName="Type Into 'Search name or number'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="540,274" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InUiElement="{x:Null}" InteractionMode="SameAsCard" OutUiElement="{x:Null}" ScopeIdentifier="3e971a4b-2cda-48f4-a5a5-1705381bb3b4" SecureText="{x:Null}" Text="NOC GROUP" Timeout="{x:Null}" Version="V5">
+                <uix:NTypeInto.Target>
+                  <uix:TargetAnchorable BrowserURL="web.whatsapp.com" CVScreenId="89538f01-2602-463a-a162-49f45148b21c" ContentHash="MLGdGqlyLkOjZ14FFNS7mQ" CvTextArea="117, 235, 124, 12" CvTextArgument="Search name or number" CvType="Text" DesignTimeRectangle="80, 226, 445, 32" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;div&amp;gt;span&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='app' tag='DIV' /&gt;" Guid="8de121d0-82c5-41e8-9a1c-2e11b5b95dae" InformativeScreenshot="8def9001644fb9cefe821907d721cae3.jpg" Reference="nygsrLDHckeuTLba4uJazA/wiDJyjQsW0aibLiF6kMwsw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='WhatsApp' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                </uix:NTypeInto.Target>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </uix:NTypeInto>
+              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayBetweenShortcuts="{x:Null}" DisplayName="Keyboard Shortcuts 'NOC GROUP'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="540,1123" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_15" InUiElement="{x:Null}" InteractionMode="HardwareEvents" OutUiElement="{x:Null}" ScopeIdentifier="3e971a4b-2cda-48f4-a5a5-1705381bb3b4" Shortcuts="[d(hk)][k(Enter)][u(hk)]" ShortcutsArgument="{x:Null}" Timeout="{x:Null}" Version="V5">
+                <uix:NKeyboardShortcuts.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="Verification target" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Target>
+                      <uix:TargetAnchorable BrowserURL="web.whatsapp.com" CVScreenId="a01b30dc-cef3-426c-ada1-55d2eeb9d8e5" ContentHash="m4ogoW1rFk6fLf7h-4mcqw" CvElementArea="184, 264, 71, 28" CvTextArea="194, 272, 50, 12" CvTextArgument="Favorites" CvType="Button" DesignTimeRectangle="185, 266, 69, 25" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='label_item_2' tag='BUTTON' type='button' class='html-button xdj266r x14z9mp xat24cr x1lziwak xexx8yu x18d9i69 x178xt8z x1lun4ml xso031l xpilrb4 x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu xnj1f2r x2uibgs xkveyfu x12llq9 x1n2onr6 x1ypdohk x1s928wv x1j6awrg x1m1drc7 x17cx49 xnbfe2x x1xrz1ek x77mdso x1fidlvn x1nys2zw x14gt54a x2q1x1w xmf22ne xjbqb8w xhslqc4 xtnn1bt x9v5kkp xmw7ebm xrdum7p x3oybdh x13t8fmb x11xpdln xum2xem xgqtt45 x9f619 xt8t1vi x1xc408v x129tdwq x15urzxu x10w6t97 x1iw51ew xde1mab' aaname='Favorites' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Favorites' /&gt;" Guid="efd8812e-787f-424f-bf12-5c921f305df2" InformativeScreenshot="a6a76345160440733233d849bb765ae1.jpg" Reference="nygsrLDHckeuTLba4uJazA/an5W1_c7ikOGmVQVYkIEyw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='WhatsApp' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target CVScreenId="a01b30dc-cef3-426c-ada1-55d2eeb9d8e5" CvElementArea="184, 264, 71, 28" CvTextArea="194, 272, 50, 12" CvTextArgument="Favorites" CvType="Button" DesignTimeRectangle="196, 271, 47, 16" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Favorites' parentid='label_item_2' tag='SPAN' type='' class='html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x1lliihq x193iq5w x6ikm8r x10wlt62 xlyipyv xuxw1ft' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Favorites' /&gt;" Guid="ab78d75b-8c35-447c-b722-2603cbb5bb38" SearchSteps="FuzzySelector, CV" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:VerifyExecutionOptions.Target>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NKeyboardShortcuts.VerifyOptions>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </uix:NKeyboardShortcuts>
+              <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dt_FinalQueue]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="540,2678" sap2010:WorkflowViewState.IdRef="ForEachRow_2" MaxIterations="{x:Null}" Values="{x:Null}">
+                <ui:ForEachRow.Body>
+                  <ActivityAction x:TypeArguments="sd:DataRow">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="538,2312" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="504,175" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;ImagePath value: &quot; + CurrentRow(&quot;ImagePath&quot;).ToString]" />
+                      <Assign sap:VirtualizedContainerService.HintSize="504,175" sap2010:WorkflowViewState.IdRef="Assign_8">
+                        <Assign.To>
+                          <OutArgument x:TypeArguments="x:String">[str_ImagePath]</OutArgument>
+                        </Assign.To>
+                        <Assign.Value>
+                          <InArgument x:TypeArguments="x:String">[CurrentRow("ImagePath").ToString]</InArgument>
+                        </Assign.Value>
+                      </Assign>
+                      <ui:IfElseIfV2 Condition="[CurrentRow(&quot;ImagePath&quot;).ToString.Contains(&quot;image_1.png&quot;)]" DisplayName="Else If" sap:VirtualizedContainerService.HintSize="504,1902" sap2010:WorkflowViewState.IdRef="IfElseIfV2_1">
+                        <ui:IfElseIfV2.Else>
+                          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="502,25" sap2010:WorkflowViewState.IdRef="Sequence_22">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ui:InvokeCode Code="Dim img As System.Drawing.Image = System.Drawing.Image.FromFile(str_ImagePath)&#xA;Dim ms As New System.IO.MemoryStream()&#xA;img.Save(ms, System.Drawing.Imaging.ImageFormat.Png)&#xA;Dim bmp As New System.Drawing.Bitmap(ms)&#xA;System.Windows.Forms.Clipboard.SetImage(bmp)" ContinueOnError="{x:Null}" DisplayName="Invoke Code" sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="InvokeCode_6">
+                              <ui:InvokeCode.Arguments>
+                                <InArgument x:TypeArguments="x:String" x:Key="str_ImagePath">[CurrentRow("ImagePath").ToString]</InArgument>
+                              </ui:InvokeCode.Arguments>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </ui:InvokeCode>
+                            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayBetweenShortcuts="{x:Null}" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_12" InScope="{x:Null}" InUiElement="{x:Null}" InteractionMode="HardwareEvents" OutUiElement="{x:Null}" ScopeIdentifier="3e971a4b-2cda-48f4-a5a5-1705381bb3b4" Shortcuts="[d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" ShortcutsArgument="{x:Null}" Timeout="{x:Null}" Version="V5">
+                              <uix:NKeyboardShortcuts.VerifyOptions>
+                                <uix:VerifyExecutionOptions DisplayName="Verification target" Mode="AspectChanges">
+                                  <uix:VerifyExecutionOptions.Retry>
+                                    <InArgument x:TypeArguments="x:Boolean" />
+                                  </uix:VerifyExecutionOptions.Retry>
+                                  <uix:VerifyExecutionOptions.Timeout>
+                                    <InArgument x:TypeArguments="x:Double" />
+                                  </uix:VerifyExecutionOptions.Timeout>
+                                </uix:VerifyExecutionOptions>
+                              </uix:NKeyboardShortcuts.VerifyOptions>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </uix:NKeyboardShortcuts>
+                            <ui:SetToClipboard ContinueOnError="{x:Null}" DisplayName="Set To Clipboard" sap:VirtualizedContainerService.HintSize="416,92" sap2010:WorkflowViewState.IdRef="SetToClipboard_7" Text="[CurrentRow(&quot;Caption&quot;).ToString]" />
+                            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayBetweenShortcuts="{x:Null}" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_14" InScope="{x:Null}" InUiElement="{x:Null}" InteractionMode="HardwareEvents" OutUiElement="{x:Null}" ScopeIdentifier="3e971a4b-2cda-48f4-a5a5-1705381bb3b4" Shortcuts="[d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" ShortcutsArgument="{x:Null}" Timeout="{x:Null}" Version="V5">
+                              <uix:NKeyboardShortcuts.VerifyOptions>
+                                <uix:VerifyExecutionOptions DisplayName="Verification target" Mode="AspectChanges">
+                                  <uix:VerifyExecutionOptions.Retry>
+                                    <InArgument x:TypeArguments="x:Boolean" />
+                                  </uix:VerifyExecutionOptions.Retry>
+                                  <uix:VerifyExecutionOptions.Timeout>
+                                    <InArgument x:TypeArguments="x:Double" />
+                                  </uix:VerifyExecutionOptions.Timeout>
+                                </uix:VerifyExecutionOptions>
+                              </uix:NKeyboardShortcuts.VerifyOptions>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </uix:NKeyboardShortcuts>
+                          </Sequence>
+                        </ui:IfElseIfV2.Else>
+                        <ui:IfElseIfV2.ElseIfs>
+                          <sc:BindingList x:TypeArguments="ui:IfElseIfBlock" AllowEdit="True" AllowNew="True" AllowRemove="True" RaiseListChangedEvents="True">
+                            <ui:IfElseIfBlock BlockType="ElseIf" Condition="[CurrentRow(&quot;ImagePath&quot;).ToString.Contains(&quot;image_2.png&quot;)]" DisplayName="If else if block" sap2010:WorkflowViewState.IdRef="IfElseIfBlock_1">
+                              <ui:IfElseIfBlock.Then>
+                                <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="502,830" sap2010:WorkflowViewState.IdRef="Sequence_21">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <uix:NClick ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickType="Single" ContinueOnError="{x:Null}" CursorMotionType="{x:Null}" DelayAfter="5" DelayBefore="{x:Null}" DisplayName="Click 'NOC GROUP'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="468,294" sap2010:WorkflowViewState.IdRef="NClick_9" InUiElement="{x:Null}" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" OutUiElement="{x:Null}" ScopeIdentifier="3e971a4b-2cda-48f4-a5a5-1705381bb3b4" Timeout="{x:Null}" UnblockInput="{x:Null}" Version="V5">
+                                    <uix:NClick.Target>
+                                      <uix:TargetAnchorable BrowserURL="web.whatsapp.com" CVScreenId="6e4ce5e8-e271-4297-9b49-d4fe8a1cec57" CvTextArea="132, 417, 78, 13" CvTextArgument="NOC GROUP" CvType="Text" DesignTimeRectangle="134, 415, 331, 19" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='NOC GROUP' parentid='pane-side' tag='SPAN' /&gt;" Guid="f3572fbd-8786-4664-b6fc-68e338914e1f" InformativeScreenshot="391813e343ed75699cfc6eb48a23afc6.jpg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='WhatsApp' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NClick.Target>
+                                    <uix:NClick.VerifyOptions>
+                                      <uix:VerifyExecutionOptions DisplayName="Verification target" Mode="Appears">
+                                        <uix:VerifyExecutionOptions.Retry>
+                                          <InArgument x:TypeArguments="x:Boolean" />
+                                        </uix:VerifyExecutionOptions.Retry>
+                                        <uix:VerifyExecutionOptions.Target>
+                                          <uix:TargetAnchorable BrowserURL="web.whatsapp.com" CVScreenId="b06d77cb-7f4c-4fa4-a736-614b25426f8e" ContentHash="MiYBH0VaNkeU4YsS7ri42g" CvTextArea="132, 417, 78, 13" CvTextArgument="NOC GROUP" CvType="Text" DesignTimeRectangle="134, 415, 331, 19" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='NOC GROUP' parentid='pane-side' tag='SPAN' /&gt;" Guid="400add5d-a1c1-48da-a89b-f626f45bd07b" InformativeScreenshot="c070c1a64a634ddc2a0f7beba2c3ac7c.jpg" Reference="nygsrLDHckeuTLba4uJazA/Y5GhVvQE6kOwlnUBcWFelA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='WhatsApp' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                            <uix:TargetAnchorable.Anchors>
+                                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                <uix:Target CVScreenId="b06d77cb-7f4c-4fa4-a736-614b25426f8e" CvElementArea="78, 411, 46, 45" CvType="Icon" DesignTimeRectangle="72, 404, 62, 58" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' idx='4' parentid='pane-side' tag='DIV' /&gt;" Guid="a67824da-e2d7-4d0a-8184-d1a8797b49fa" ImageBase64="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" SearchSteps="Selector, CV" />
+                                              </scg:List>
+                                            </uix:TargetAnchorable.Anchors>
+                                          </uix:TargetAnchorable>
+                                        </uix:VerifyExecutionOptions.Target>
+                                        <uix:VerifyExecutionOptions.Timeout>
+                                          <InArgument x:TypeArguments="x:Double" />
+                                        </uix:VerifyExecutionOptions.Timeout>
+                                      </uix:VerifyExecutionOptions>
+                                    </uix:NClick.VerifyOptions>
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                  </uix:NClick>
+                                  <ui:SetToClipboard ContinueOnError="{x:Null}" DisplayName="Set To Clipboard" sap:VirtualizedContainerService.HintSize="468,92" sap2010:WorkflowViewState.IdRef="SetToClipboard_6" Text="[CurrentRow(&quot;Caption&quot;).ToString]" />
+                                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayBetweenShortcuts="{x:Null}" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="468,57" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_11" InUiElement="{x:Null}" InteractionMode="HardwareEvents" OutUiElement="{x:Null}" ScopeIdentifier="3e971a4b-2cda-48f4-a5a5-1705381bb3b4" Shortcuts="[d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" ShortcutsArgument="{x:Null}" Timeout="{x:Null}" Version="V5">
+                                    <uix:NKeyboardShortcuts.VerifyOptions>
+                                      <uix:VerifyExecutionOptions DisplayName="Verification target" Mode="AspectChanges">
+                                        <uix:VerifyExecutionOptions.Retry>
+                                          <InArgument x:TypeArguments="x:Boolean" />
+                                        </uix:VerifyExecutionOptions.Retry>
+                                        <uix:VerifyExecutionOptions.Timeout>
+                                          <InArgument x:TypeArguments="x:Double" />
+                                        </uix:VerifyExecutionOptions.Timeout>
+                                      </uix:VerifyExecutionOptions>
+                                    </uix:NKeyboardShortcuts.VerifyOptions>
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                  </uix:NKeyboardShortcuts>
+                                  <ui:InvokeCode Code="Dim img As System.Drawing.Image = System.Drawing.Image.FromFile(str_ImagePath)&#xA;Dim ms As New System.IO.MemoryStream()&#xA;img.Save(ms, System.Drawing.Imaging.ImageFormat.Png)&#xA;Dim bmp As New System.Drawing.Bitmap(ms)&#xA;System.Windows.Forms.Clipboard.SetImage(bmp)" ContinueOnError="{x:Null}" DisplayName="Invoke Code" sap:VirtualizedContainerService.HintSize="468,57" sap2010:WorkflowViewState.IdRef="InvokeCode_7">
+                                    <ui:InvokeCode.Arguments>
+                                      <InArgument x:TypeArguments="x:String" x:Key="str_ImagePath">[CurrentRow("ImagePath").ToString]</InArgument>
+                                    </ui:InvokeCode.Arguments>
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                  </ui:InvokeCode>
+                                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayBetweenShortcuts="{x:Null}" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="468,57" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_13" InUiElement="{x:Null}" InteractionMode="HardwareEvents" OutUiElement="{x:Null}" ScopeIdentifier="3e971a4b-2cda-48f4-a5a5-1705381bb3b4" Shortcuts="[d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" ShortcutsArgument="{x:Null}" Timeout="{x:Null}" Version="V5">
+                                    <uix:NKeyboardShortcuts.VerifyOptions>
+                                      <uix:VerifyExecutionOptions DisplayName="Verification target" Mode="AspectChanges">
+                                        <uix:VerifyExecutionOptions.Retry>
+                                          <InArgument x:TypeArguments="x:Boolean" />
+                                        </uix:VerifyExecutionOptions.Retry>
+                                        <uix:VerifyExecutionOptions.Timeout>
+                                          <InArgument x:TypeArguments="x:Double" />
+                                        </uix:VerifyExecutionOptions.Timeout>
+                                      </uix:VerifyExecutionOptions>
+                                    </uix:NKeyboardShortcuts.VerifyOptions>
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                  </uix:NKeyboardShortcuts>
+                                  <uix:NClick ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickType="Single" ContinueOnError="{x:Null}" CursorMotionType="{x:Null}" DisplayName="Click 'Type a message'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="468,213" sap2010:WorkflowViewState.IdRef="NClick_10" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="3e971a4b-2cda-48f4-a5a5-1705381bb3b4" UnblockInput="{x:Null}" Version="V5">
+                                    <uix:NClick.DelayAfter>
+                                      <InArgument x:TypeArguments="x:Double" />
+                                    </uix:NClick.DelayAfter>
+                                    <uix:NClick.DelayBefore>
+                                      <InArgument x:TypeArguments="x:Double" />
+                                    </uix:NClick.DelayBefore>
+                                    <uix:NClick.InUiElement>
+                                      <InArgument x:TypeArguments="ui:UiElement" />
+                                    </uix:NClick.InUiElement>
+                                    <uix:NClick.OutUiElement>
+                                      <OutArgument x:TypeArguments="ui:UiElement" />
+                                    </uix:NClick.OutUiElement>
+                                    <uix:NClick.Target>
+                                      <uix:TargetAnchorable BrowserURL="web.whatsapp.com" CVScreenId="4ed99fb5-842c-4099-9648-cf85f91a2b08" ContentHash="B8oX0--dnEmbcMt4JwRPHw" CvTextArea="622, 818, 90, 15" CvTextArgument="Type a message" CvType="Text" DesignTimeRectangle="550, 804, 1044, 42" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;footer&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;div&amp;gt;div&amp;gt;div' parentid='main' tabindex='-1' tag='DIV' /&gt;" Guid="a4bbee05-81e0-41a4-9851-64b1db89835f" InformativeScreenshot="22096253118765457f83a78a1a77c132.jpg" Reference="nygsrLDHckeuTLba4uJazA/tN_7ldW0wUK57Kd9DcosGQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='WhatsApp' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                        <uix:TargetAnchorable.Anchors>
+                                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                            <uix:Target CVScreenId="4ed99fb5-842c-4099-9648-cf85f91a2b08" CvElementArea="546, 804, 1049, 41" CvType="InputBox" DesignTimeRectangle="624, 817, 929, 17" FullSelectorArgument="&lt;webctrl tag='P' /&gt;" Guid="0656f051-b507-4044-a57b-d8f7aedba1d7" SearchSteps="Selector, CV" />
+                                          </scg:List>
+                                        </uix:TargetAnchorable.Anchors>
+                                      </uix:TargetAnchorable>
+                                    </uix:NClick.Target>
+                                    <uix:NClick.Timeout>
+                                      <InArgument x:TypeArguments="x:Double" />
+                                    </uix:NClick.Timeout>
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                  </uix:NClick>
+                                </Sequence>
+                              </ui:IfElseIfBlock.Then>
+                            </ui:IfElseIfBlock>
+                          </sc:BindingList>
+                        </ui:IfElseIfV2.ElseIfs>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <ui:IfElseIfV2.Then>
+                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="502,830" sap2010:WorkflowViewState.IdRef="Sequence_20">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ui:SetToClipboard ContinueOnError="{x:Null}" DisplayName="Set To Clipboard" sap:VirtualizedContainerService.HintSize="468,92" sap2010:WorkflowViewState.IdRef="SetToClipboard_5" Text="[CurrentRow(&quot;Caption&quot;).ToString]" />
+                            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayBetweenShortcuts="{x:Null}" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="468,57" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_9" InUiElement="{x:Null}" InteractionMode="HardwareEvents" OutUiElement="{x:Null}" ScopeIdentifier="3e971a4b-2cda-48f4-a5a5-1705381bb3b4" Shortcuts="[d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" ShortcutsArgument="{x:Null}" Timeout="{x:Null}" Version="V5">
+                              <uix:NKeyboardShortcuts.VerifyOptions>
+                                <uix:VerifyExecutionOptions DisplayName="Verification target" Mode="AspectChanges">
+                                  <uix:VerifyExecutionOptions.Retry>
+                                    <InArgument x:TypeArguments="x:Boolean" />
+                                  </uix:VerifyExecutionOptions.Retry>
+                                  <uix:VerifyExecutionOptions.Timeout>
+                                    <InArgument x:TypeArguments="x:Double" />
+                                  </uix:VerifyExecutionOptions.Timeout>
+                                </uix:VerifyExecutionOptions>
+                              </uix:NKeyboardShortcuts.VerifyOptions>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </uix:NKeyboardShortcuts>
+                            <ui:InvokeCode Code="Dim img As System.Drawing.Image = System.Drawing.Image.FromFile(str_ImagePath)&#xA;Dim ms As New System.IO.MemoryStream()&#xA;img.Save(ms, System.Drawing.Imaging.ImageFormat.Png)&#xA;Dim bmp As New System.Drawing.Bitmap(ms)&#xA;System.Windows.Forms.Clipboard.SetImage(bmp)" ContinueOnError="{x:Null}" DisplayName="Invoke Code" sap:VirtualizedContainerService.HintSize="468,57" sap2010:WorkflowViewState.IdRef="InvokeCode_5">
+                              <ui:InvokeCode.Arguments>
+                                <InArgument x:TypeArguments="x:String" x:Key="str_ImagePath">[CurrentRow("ImagePath").ToString]</InArgument>
+                              </ui:InvokeCode.Arguments>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </ui:InvokeCode>
+                            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayBetweenShortcuts="{x:Null}" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="468,57" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_10" InUiElement="{x:Null}" InteractionMode="HardwareEvents" OutUiElement="{x:Null}" ScopeIdentifier="3e971a4b-2cda-48f4-a5a5-1705381bb3b4" Shortcuts="[d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" ShortcutsArgument="{x:Null}" Timeout="{x:Null}" Version="V5">
+                              <uix:NKeyboardShortcuts.VerifyOptions>
+                                <uix:VerifyExecutionOptions DisplayName="Verification target" Mode="AspectChanges">
+                                  <uix:VerifyExecutionOptions.Retry>
+                                    <InArgument x:TypeArguments="x:Boolean" />
+                                  </uix:VerifyExecutionOptions.Retry>
+                                  <uix:VerifyExecutionOptions.Timeout>
+                                    <InArgument x:TypeArguments="x:Double" />
+                                  </uix:VerifyExecutionOptions.Timeout>
+                                </uix:VerifyExecutionOptions>
+                              </uix:NKeyboardShortcuts.VerifyOptions>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </uix:NKeyboardShortcuts>
+                            <uix:NClick ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickType="Single" ContinueOnError="{x:Null}" CursorMotionType="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Click 'Button'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="468,222" sap2010:WorkflowViewState.IdRef="NClick_18" InUiElement="{x:Null}" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" OutUiElement="{x:Null}" ScopeIdentifier="3e971a4b-2cda-48f4-a5a5-1705381bb3b4" Timeout="{x:Null}" UnblockInput="{x:Null}" Version="V5">
+                              <uix:NClick.Target>
+                                <uix:TargetAnchorable BrowserURL="web.whatsapp.com" CVScreenId="fb45f591-303c-4adf-ab75-b06dd61f2c30" ContentHash="3BuFzsq_h0q4r6naCDayWA" CvElementArea="184, 264, 71, 28" CvTextArea="194, 272, 50, 12" CvTextArgument="Favorites" CvType="Button" DesignTimeRectangle="185, 266, 69, 25" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span' idx='3' parentid='side' tag='SPAN' /&gt;" Guid="29c5704b-66dd-47f9-8418-c4896bf25917" InformativeScreenshot="250e069861e4b8020e724182982c119e.jpg" Reference="nygsrLDHckeuTLba4uJazA/rzx-uReUqkOnmb43nmToYQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='WhatsApp' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                  <uix:TargetAnchorable.Anchors>
+                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                      <uix:Target CVScreenId="fb45f591-303c-4adf-ab75-b06dd61f2c30" CvElementArea="437, 264, 35, 29" CvType="Button" DesignTimeRectangle="447, 271, 16, 16" FuzzySelectorArgument="&lt;webctrl parentid='additional-filters' tag='SPAN' type='' class='x1qx5ct2 xw4jnvo' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:text='ic-arrow-drop-down' /&gt;" Guid="69a3d0e6-016e-4c2f-8d12-5abe8757642b" SearchSteps="FuzzySelector, CV" />
+                                    </scg:List>
+                                  </uix:TargetAnchorable.Anchors>
+                                </uix:TargetAnchorable>
+                              </uix:NClick.Target>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </uix:NClick>
+                            <uix:NClick ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickType="Single" ContinueOnError="True" CursorMotionType="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Click 'Icon'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="468,285" sap2010:WorkflowViewState.IdRef="NClick_13" InUiElement="{x:Null}" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" OutUiElement="{x:Null}" ScopeIdentifier="3e971a4b-2cda-48f4-a5a5-1705381bb3b4" Timeout="{x:Null}" UnblockInput="{x:Null}" Version="V5">
+                              <uix:NClick.Target>
+                                <uix:TargetAnchorable BrowserURL="web.whatsapp.com" CVScreenId="d9e6af29-339c-452f-b94b-0a8e4c3a7f93" ContentHash="whdUbqzEx0eZDvxuPuPQEg" CvElementArea="1554, 806, 38, 37" CvType="Icon" DesignTimeRectangle="1557, 809, 32, 32" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;footer&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;div' idx='2' parentid='main' tag='DIV' /&gt;" Guid="435c86e2-2c77-4e93-893a-0d27a77ee851" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKnSURBVFhHzZi7b9NAGMA7JyExIck5tmOf46gwlFfVDhGPwhDxkhBLWyIKpIrEiJhAYkKCBYHExsDUAYEiBhakoiAU/rMPfQdO7Xvgs+OEDL8luscv3/fdne9WOqursGg8SoEQAvVGAxqEMIhpAvV9WOEbL4qg04GmZQlS6YU216D94ib4oz744wH4k2Ec/G3UZ22wrdCfw3acmJS+0N3uHwmc9Jcm2HbUZ32F8RRSWkL+wY44WVoOdoRxo4Tp+7cQRgVTwA+elfFAGS2sKSx0pVDw6Eq69OgyGbKx+fkQXH1yIYzMPGRCJkNlpKRCuaZJBaZPMrcglEsB6yIp9LgQporvNGf41MWE2D4j6RRiv78Nzoc7wu8zgfuUVGhzLbGQK+dbUCgUwNjwwHx+FeiPfaFNarDAIzv6VIgdB3xjjvJpmwmFFIkB9b11cD/vCm3TwI4ZXigpXQgvNKVYAKPrQ/NlD+jPDFGLpO1ISGOpK4UilOwq1Pc3wP2S/AenRLaAI6GE+kHot/tgvb4Otb11VkfFYyVBKIpxOQD73S1hHAGsoyxCPHQ8APL4ApSaxwWZKN7hA6FvjFmEvK/3wHy2BdVrp6DYMITJYxHq+mC/TV4smYWqvZPCpDzFahlqu+fA/bgt9FciFZqxqMsdAuTJRaCHD4V+iUiLOsuyx+V+KQDrzQ2tCCuRLXudjbFyxmEipRMVqG2fhdanfA5i6caoc3Q0X/XAfLoF9HuGtKhQHR26acsd5eGKLNvnB4vSUn2ghVIaW8DM6H7CMpbtIx/5H9cgvJsphRgLvii2XDdB6C+5FLqkgKPQdptdp7WEGHN8bGh5Hru1Jt/tZeT8HGM5DktV+AKSXignsGZMy2JPMO0gYI9V2s8xeeNSyibHiFi2zZ7ywger30umgS4sQdZtAAAAAElFTkSuQmCC" InformativeScreenshot="6ae2d3ba8e8477b3b900229bdde69b9a.jpg" Reference="nygsrLDHckeuTLba4uJazA/srrWhxNaaEyY5G7Mj0rMgg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='WhatsApp' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                              </uix:NClick.Target>
+                              <uix:NClick.VerifyOptions>
+                                <uix:VerifyExecutionOptions DisplayName="Verification target" Mode="Disappears">
+                                  <uix:VerifyExecutionOptions.Retry>
+                                    <InArgument x:TypeArguments="x:Boolean" />
+                                  </uix:VerifyExecutionOptions.Retry>
+                                  <uix:VerifyExecutionOptions.Target>
+                                    <uix:TargetAnchorable BrowserURL="web.whatsapp.com" CVScreenId="a243c3be-b142-44c9-8340-68c8902fafbb" ContentHash="vxCm9GbScUyQy-aNTY46ug" CvElementArea="1554, 806, 38, 37" CvType="Icon" DesignTimeRectangle="1557, 809, 32, 32" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;footer&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;div' idx='2' parentid='main' tag='DIV' /&gt;" Guid="eb652641-672f-4e75-bd6a-c2c449faf203" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKnSURBVFhHzZi7b9NAGMA7JyExIck5tmOf46gwlFfVDhGPwhDxkhBLWyIKpIrEiJhAYkKCBYHExsDUAYEiBhakoiAU/rMPfQdO7Xvgs+OEDL8luscv3/fdne9WOqursGg8SoEQAvVGAxqEMIhpAvV9WOEbL4qg04GmZQlS6YU216D94ib4oz744wH4k2Ec/G3UZ22wrdCfw3acmJS+0N3uHwmc9Jcm2HbUZ32F8RRSWkL+wY44WVoOdoRxo4Tp+7cQRgVTwA+elfFAGS2sKSx0pVDw6Eq69OgyGbKx+fkQXH1yIYzMPGRCJkNlpKRCuaZJBaZPMrcglEsB6yIp9LgQporvNGf41MWE2D4j6RRiv78Nzoc7wu8zgfuUVGhzLbGQK+dbUCgUwNjwwHx+FeiPfaFNarDAIzv6VIgdB3xjjvJpmwmFFIkB9b11cD/vCm3TwI4ZXigpXQgvNKVYAKPrQ/NlD+jPDFGLpO1ISGOpK4UilOwq1Pc3wP2S/AenRLaAI6GE+kHot/tgvb4Otb11VkfFYyVBKIpxOQD73S1hHAGsoyxCPHQ8APL4ApSaxwWZKN7hA6FvjFmEvK/3wHy2BdVrp6DYMITJYxHq+mC/TV4smYWqvZPCpDzFahlqu+fA/bgt9FciFZqxqMsdAuTJRaCHD4V+iUiLOsuyx+V+KQDrzQ2tCCuRLXudjbFyxmEipRMVqG2fhdanfA5i6caoc3Q0X/XAfLoF9HuGtKhQHR26acsd5eGKLNvnB4vSUn2ghVIaW8DM6H7CMpbtIx/5H9cgvJsphRgLvii2XDdB6C+5FLqkgKPQdptdp7WEGHN8bGh5Hru1Jt/tZeT8HGM5DktV+AKSXignsGZMy2JPMO0gYI9V2s8xeeNSyibHiFi2zZ7ywger30umgS4sQdZtAAAAAElFTkSuQmCC" InformativeScreenshot="6ae2d3ba8e8477b3b900229bdde69b9a.jpg" Reference="nygsrLDHckeuTLba4uJazA/DDwQqLVOUUaolzjPCSTHXA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='WhatsApp' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                                  </uix:VerifyExecutionOptions.Target>
+                                  <uix:VerifyExecutionOptions.Timeout>
+                                    <InArgument x:TypeArguments="x:Double" />
+                                  </uix:VerifyExecutionOptions.Timeout>
+                                </uix:VerifyExecutionOptions>
+                              </uix:NClick.VerifyOptions>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </uix:NClick>
+                          </Sequence>
+                        </ui:IfElseIfV2.Then>
+                      </ui:IfElseIfV2>
+                    </Sequence>
+                  </ActivityAction>
+                </ui:ForEachRow.Body>
+              </ui:ForEachRow>
+              <uix:NClick ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickType="Single" ContinueOnError="{x:Null}" CursorMotionType="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Click 'Button(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="540,213" sap2010:WorkflowViewState.IdRef="NClick_19" InUiElement="{x:Null}" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" OutUiElement="{x:Null}" ScopeIdentifier="3e971a4b-2cda-48f4-a5a5-1705381bb3b4" Timeout="{x:Null}" UnblockInput="{x:Null}" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable BrowserURL="web.whatsapp.com" CVScreenId="3911a6ea-0d1b-458d-b075-6048da8c0e33" ContentHash="oMZzeY0hsEam8IJmP_y68Q" CvElementArea="77, 263, 40, 30" CvTextArea="89, 272, 16, 12" CvTextArgument="All" CvType="Button" DesignTimeRectangle="80, 266, 35, 25" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='all-filter' tag='BUTTON' type='button' class='html-button xdj266r x14z9mp xat24cr x1lziwak xexx8yu x18d9i69 x178xt8z x1lun4ml xso031l xpilrb4 x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu xnj1f2r x2uibgs xkveyfu x12llq9 x1n2onr6 x1ypdohk x1s928wv x1j6awrg x1m1drc7 x17cx49 xnbfe2x x1xrz1ek x77mdso x1fidlvn x1nys2zw x14gt54a x2q1x1w xmf22ne x1abdmlv xk4n5i7 xtnn1bt x9v5kkp xmw7ebm xrdum7p x3oybdh x13t8fmb x11xpdln xum2xem xgqtt45 x9f619 xt8t1vi x1xc408v x129tdwq x15urzxu x10w6t97 x1iw51ew xde1mab' aaname='All' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='All' /&gt;" Guid="ad4f2f38-75c3-44a8-8d53-d1a020f93e16" InformativeScreenshot="44efe3866f48c20239af9d84566d1236.jpg" Reference="nygsrLDHckeuTLba4uJazA/2xIg7hC6d06DXDgyse3MEA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='WhatsApp' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                    <uix:TargetAnchorable.Anchors>
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                        <uix:Target CVScreenId="3911a6ea-0d1b-458d-b075-6048da8c0e33" CvElementArea="77, 263, 40, 30" CvTextArea="89, 272, 16, 12" CvTextArgument="All" CvType="Button" DesignTimeRectangle="91, 271, 13, 16" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='All' parentid='all-filter' tag='SPAN' type='' class='html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x1lliihq x193iq5w x6ikm8r x10wlt62 xlyipyv xuxw1ft' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='All' /&gt;" Guid="2af92740-0277-4f39-9397-7c5a14732f44" SearchSteps="FuzzySelector, CV" />
+                      </scg:List>
+                    </uix:TargetAnchorable.Anchors>
+                  </uix:TargetAnchorable>
+                </uix:NClick.Target>
+              </uix:NClick>
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.OCREngine>
+          <ActivityFunc x:TypeArguments="sd1:Image, scg:IEnumerable(scg:KeyValuePair(sd2:Rectangle, x:String))">
+            <ActivityFunc.Argument>
+              <DelegateInArgument x:TypeArguments="sd1:Image" Name="Image" />
+            </ActivityFunc.Argument>
+          </ActivityFunc>
+        </uix:NApplicationCard.OCREngine>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="-8, -8, 1616, 868" BrowserType="Edge" ContentHash="oWIcUzeBi0qp7yVdpg1O6w" IconBase64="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" InformativeScreenshot="170c2b3a82f1097b6a741ea257ad5c9e.jpg" Reference="nygsrLDHckeuTLba4uJazA/5bmiBjgMeEq2Va41Edeccw" Selector="&lt;html app='msedge.exe' title='WhatsApp' /&gt;" Url="https://web.whatsapp.com/" Version="V2">
+            <uix:TargetApp.Arguments>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.Arguments>
+            <uix:TargetApp.WorkingDirectory>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.WorkingDirectory>
+          </uix:TargetApp>
+        </uix:NApplicationCard.TargetApp>
+      </uix:NApplicationCard>
+    </Sequence>
+  </Sequence>
+</Activity>

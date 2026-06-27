@@ -1,0 +1,964 @@
+﻿<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:upr="clr-namespace:UiPath.Platform.ResourceHandling;assembly=UiPath.Platform" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Core.Activities.Orchestrator</x:String>
+      <x:String>UiPath.Web.Activities.Http.Models</x:String>
+      <x:String>System.Net</x:String>
+      <x:String>UiPath.Web.Activities.Http</x:String>
+      <x:String>UiPath.Sdk.Activities</x:String>
+      <x:String>UiPath.Sdk.Activities.DependencyInjection.Contracts</x:String>
+      <x:String>UiPath.Sdk.Activities.DependencyInjection</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>System.Net.Primitives</AssemblyReference>
+      <AssemblyReference>System.Net.HttpListener</AssemblyReference>
+      <AssemblyReference>System.Net.WebProxy</AssemblyReference>
+      <AssemblyReference>System.Net.NameResolution</AssemblyReference>
+      <AssemblyReference>System.Net.WebHeaderCollection</AssemblyReference>
+      <AssemblyReference>System.Net.WebClient</AssemblyReference>
+      <AssemblyReference>System.Net.Requests</AssemblyReference>
+      <AssemblyReference>System.Net.ServicePoint</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>System.Linq.Async.Queryable</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="821,13799" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="str_FileNameA" />
+      <Variable x:TypeArguments="x:String" Name="str_FullPathA" />
+      <Variable x:TypeArguments="x:String" Name="str_FileNameC" />
+      <Variable x:TypeArguments="x:String" Name="str_FullPathC" />
+      <Variable x:TypeArguments="x:String" Name="str_FileNameM" />
+      <Variable x:TypeArguments="x:String" Name="str_FullPathM" />
+      <Variable x:TypeArguments="scg:IEnumerable(ui:UiElement)" Name="colHalaman" />
+      <Variable x:TypeArguments="x:String" Name="strTeksSlide" />
+      <Variable x:TypeArguments="x:Int32" Default="0" Name="maxSlide" />
+      <Variable x:TypeArguments="x:Int32" Default="0" Name="mem_Counter" />
+      <Variable x:TypeArguments="x:Int32" Default="0" Name="cpu_Counter" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="SingleWindow" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Always]" ConnectionId="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Edge Hypercare Demo - NOC Dashboards - Dashbo" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="520,13776" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InUiElement="{x:Null}" InteractionMode="DebuggerApi" IsIncognito="{x:Null}" OpenMode="Always" OutUiElement="[GlobalVariablesNamespace.GlobalVariables.outputElement]" ScopeGuid="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" UserDataFolderMode="{x:Null}" UserDataFolderPath="{x:Null}" Version="V2" WebDriverMode="{x:Null}" WindowResize="Maximize">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="518,13554" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayBetweenShortcuts="{x:Null}" DisplayName="Resize to 100%" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_2" InUiElement="{x:Null}" InteractionMode="HardwareEvents" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Shortcuts="[d(hk)][d(ctrl)][k(Num0)][u(ctrl)][u(hk)]" ShortcutsArgument="{x:Null}" Timeout="{x:Null}" Version="V5">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NKeyboardShortcuts>
+            <ui:RepeatNumberOfTimesX DisplayName="Resize to 125%" sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="RepeatNumberOfTimesX_2" NumberOfTimes="2" StartAt="1">
+              <ui:RepeatNumberOfTimesX.Body>
+                <ActivityAction x:TypeArguments="x:Int32">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentItem" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,460" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayBetweenShortcuts="{x:Null}" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,396" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_3" InScope="{x:Null}" InUiElement="{x:Null}" InteractionMode="HardwareEvents" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Shortcuts="[d(hk)][d(ctrl)][k(Add)][u(ctrl)][u(hk)]" ShortcutsArgument="{x:Null}" Timeout="{x:Null}" Version="V5" />
+                  </Sequence>
+                </ActivityAction>
+              </ui:RepeatNumberOfTimesX.Body>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:RepeatNumberOfTimesX>
+            <uix:NGoToUrl ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Go To URL - " sap:VirtualizedContainerService.HintSize="484,151" sap2010:WorkflowViewState.IdRef="NGoToUrl_2" InUiElement="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Url="https://10.0.0.1:3000/d/demo-dash/hypercare-demo?orgId=1&amp;from=now-4h&amp;to=now&amp;timezone=browser&amp;refresh=1m&amp;viewPanel=panel-66" Version="V5" />
+            <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="484,123" sap2010:WorkflowViewState.IdRef="Delay_17" />
+            <uix:NGetText ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Get Text 'LAST TEXT'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="NGetText_2" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" ScrapingOptions="{x:Null}" TextString="[strTeksSlide]" Timeout="{x:Null}" Version="V5" WordsInfo="{x:Null}">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" CVScreenId="ec8fb441-3672-41c8-9994-d7ce73b16e59" CvElementArea="953, 786, 42, 34" CvType="Button" DesignTimeRectangle="647, 788, 39, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' css-selector='li:nth-last-child(2) &amp;gt; button' /&gt;" Guid="44a4f4a6-1d2c-4ae2-bcfb-4f07de570130" InformativeScreenshot="25c13451fca72dbb270660017a674c36.jpg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="None" />
+              </uix:NGetText.Target>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NGetText>
+            <Assign sap:VirtualizedContainerService.HintSize="484,175" sap2010:WorkflowViewState.IdRef="Assign_12">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:Int32">[maxSlide]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:Int32">[CInt(strTeksSlide.Trim)]</InArgument>
+              </Assign.Value>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </Assign>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="484,175" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="{x:Null}" Message="[&quot;Total Slide Availability : &quot; + strTeksSlide]" />
+            <uix:NTakeScreenshot ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBeforeScreenshot="{x:Null}" DisplayName="Take Screenshot 'Overall AvailabilityOKWâ€¦'" FileName="Data\avail_1.png" FileNameMode="[UiPath.UIAutomationNext.Enums.NFileNameMode.None]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_1" InScope="{x:Null}" InUiElement="{x:Null}" OutFile="{x:Null}" OutImage="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+              <uix:NTakeScreenshot.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" DesignTimeRectangle="32, 308, 1552, 528" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='SECTION' /&gt;" Guid="0fc3c733-e106-4793-986f-baf45aeab7a7" InformativeScreenshot="7928d8f45aac16c4ae4dc2addc53b108.png" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTakeScreenshot.Target>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NTakeScreenshot>
+            <ui:ForEach x:TypeArguments="x:Int32" CurrentIndex="{x:Null}" DisplayName="For Each currentNumber" sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="ForEach`1_1" MaxIterations="{x:Null}" Values="[Enumerable.Range(1, maxSlide - 1)]">
+              <ui:ForEach.Body>
+                <ActivityAction x:TypeArguments="x:Int32">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="x:Int32" Name="currentNumber" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="450,1010" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_1">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="x:Int32">[GlobalVariables.avail_Counter]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="x:Int32">[GlobalVariables.avail_Counter + 1]</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                    <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_2">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="x:String">[str_FileNameA]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="x:String">["avail_" + (currentNumber + 1).ToString + ".png"]</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                    <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_3">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="x:String">[str_FullPathA]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="x:String">[Path.Combine("Data\",str_FileNameA)]</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                    <uix:NClick ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickType="Single" ContinueOnError="{x:Null}" CursorMotionType="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Click 'BUTTON'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="NClick_1" InScope="{x:Null}" InUiElement="{x:Null}" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" UnblockInput="{x:Null}" Version="V5">
+                      <uix:NClick.Target>
+                        <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" CVScreenId="deec94cb-0124-4cf5-b8b2-a46219c7fa22" ContentHash="n8tNQo4nSEK1TFAbz2xZzg" CvElementArea="874, 661, 29, 22" CvType="Button" DesignTimeRectangle="876, 662, 26, 19" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='next page' tag='BUTTON' type='button' /&gt;" Guid="b70b3622-75a7-421a-ac3e-db81a8e287a9" InformativeScreenshot="a8595434c7ea1e755f65a4f2090c3351.png" Reference="5ONVkL_RN0OTr2ac_SakJw/zgepBD_JDkOMV0cr_D3-sg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                      </uix:NClick.Target>
+                      <uix:NClick.VerifyOptions>
+                        <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                          <uix:VerifyExecutionOptions.Retry>
+                            <InArgument x:TypeArguments="x:Boolean" />
+                          </uix:VerifyExecutionOptions.Retry>
+                          <uix:VerifyExecutionOptions.Timeout>
+                            <InArgument x:TypeArguments="x:Double" />
+                          </uix:VerifyExecutionOptions.Timeout>
+                        </uix:VerifyExecutionOptions>
+                      </uix:NClick.VerifyOptions>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </uix:NClick>
+                    <uix:NTakeScreenshot ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBeforeScreenshot="{x:Null}" DisplayName="Take Screenshot 'Overall AvailabilityOKWâ€¦'" FileName="[str_FullPathA]" FileNameMode="[UiPath.UIAutomationNext.Enums.NFileNameMode.None]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,368" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_2" InScope="{x:Null}" InUiElement="{x:Null}" OutFile="{x:Null}" OutImage="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+                      <uix:NTakeScreenshot.Target>
+                        <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="K3Zog-rR2kOp8mDLABzWiA" DesignTimeRectangle="25, 304, 1551, 388" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='SECTION' /&gt;" Guid="e3025162-6e58-4b57-8a3d-d2294a73f8b2" InformativeScreenshot="26f43cfcba5b13889029fbe13a76becf.png" Reference="5ONVkL_RN0OTr2ac_SakJw/iu5hEUvAY0SaL-WkIcwxzA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                      </uix:NTakeScreenshot.Target>
+                    </uix:NTakeScreenshot>
+                  </Sequence>
+                </ActivityAction>
+              </ui:ForEach.Body>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:ForEach>
+            <uix:NGoToUrl ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Go To URL - " sap:VirtualizedContainerService.HintSize="484,151" sap2010:WorkflowViewState.IdRef="NGoToUrl_3" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Url="https://10.0.0.1:3000/d/demo-dash/hypercare-demo?orgId=1&amp;from=now-4h&amp;to=now&amp;timezone=browser&amp;refresh=1m&amp;viewPanel=panel-64" Version="V5" />
+            <Delay Duration="00:00:04" sap:VirtualizedContainerService.HintSize="484,123" sap2010:WorkflowViewState.IdRef="Delay_14" />
+            <uix:NSetFocus ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Set Focus 'Avg Response TimeNameLaâ€¦(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,171" sap2010:WorkflowViewState.IdRef="NSetFocus_1" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+              <uix:NSetFocus.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="BklhSSMpnUuWahiooYqtPw" DesignTimeRectangle="12, 265, 1592, 591" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' idx='2' parentid='pageContent' tag='DIV' /&gt;" Guid="62a15679-fef2-41ce-b10f-a489bc643e74" InformativeScreenshot="1aefb24619cfadec7cc2453cbc2501e0.png" Reference="5ONVkL_RN0OTr2ac_SakJw/hkL35UysmkG4J9Fxb_VstQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NSetFocus.Target>
+            </uix:NSetFocus>
+            <uix:NClick ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickType="Single" ContinueOnError="{x:Null}" CursorMotionType="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Click 'DIV'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,222" sap2010:WorkflowViewState.IdRef="NClick_12" InScope="{x:Null}" InUiElement="{x:Null}" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" UnblockInput="{x:Null}" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="fxRnuZiRZU2rYZR2AbPl4A" DesignTimeRectangle="57, 350, 61, 288" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='u-axis' idx='2' tag='DIV' /&gt;" Guid="5f09520f-a92e-4776-8a21-654919d79e5e" InformativeScreenshot="af74ab9ec2a05b18eb48dcc69e821060.png" Reference="nygsrLDHckeuTLba4uJazA/Vnrm3m3d_UWwcZggv4Efuw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NTakeScreenshot ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBeforeScreenshot="{x:Null}" DisplayName="Take Screenshot 'Avg Response TimeNameLaâ€¦(1)'" FileName="Data\response.png" FileNameMode="[UiPath.UIAutomationNext.Enums.NFileNameMode.None]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,377" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_7" InScope="{x:Null}" InUiElement="{x:Null}" OutFile="{x:Null}" OutImage="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+              <uix:NTakeScreenshot.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="BklhSSMpnUuWahiooYqtPw" DesignTimeRectangle="12, 265, 1592, 591" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' idx='2' parentid='pageContent' tag='DIV' /&gt;" Guid="62a15679-fef2-41ce-b10f-a489bc643e74" InformativeScreenshot="1aefb24619cfadec7cc2453cbc2501e0.png" Reference="5ONVkL_RN0OTr2ac_SakJw/hkL35UysmkG4J9Fxb_VstQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTakeScreenshot.Target>
+            </uix:NTakeScreenshot>
+            <uix:NGoToUrl ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Go To URL - " sap:VirtualizedContainerService.HintSize="484,151" sap2010:WorkflowViewState.IdRef="NGoToUrl_4" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Url="https://10.0.0.1:3000/d/demo-dash/hypercare-demo?orgId=1&amp;from=now-4h&amp;to=now&amp;timezone=browser&amp;refresh=1m&amp;viewPanel=panel-65" Version="V5" />
+            <Delay Duration="00:00:04" sap:VirtualizedContainerService.HintSize="484,123" sap2010:WorkflowViewState.IdRef="Delay_15" />
+            <uix:NSetFocus ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Set Focus 'Packet Loss %NameLast â€¦'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,171" sap2010:WorkflowViewState.IdRef="NSetFocus_2" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+              <uix:NSetFocus.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="d1dNrvZcN0WFxDK0nzE2ZQ" DesignTimeRectangle="24, 265, 1568, 579" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='SECTION' /&gt;" Guid="319a39bb-d399-4602-9beb-588604a7f364" InformativeScreenshot="1d24ca0f7785f770bb9a9352ac281301.png" Reference="5ONVkL_RN0OTr2ac_SakJw/Ot1kNZq0RE62VvXPhWDFgQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NSetFocus.Target>
+            </uix:NSetFocus>
+            <uix:NClick ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickType="Single" ContinueOnError="{x:Null}" CursorMotionType="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Click 'DIV(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,222" sap2010:WorkflowViewState.IdRef="NClick_13" InScope="{x:Null}" InUiElement="{x:Null}" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" UnblockInput="{x:Null}" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="SfTzU4GtlUq8B3OZM0p0zQ" DesignTimeRectangle="43, 399, 51, 399" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='u-axis' idx='2' parentid=':rn:' /&gt;" Guid="e8bc2877-bb89-483d-b333-86dabc7123ba" ImageBase64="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" InformativeScreenshot="c1a828dbc487bfa669a5e358870cd456.png" Reference="nygsrLDHckeuTLba4uJazA/1O07ibsITUGkVwtNCp3OwQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector, Image" Version="V6" WaitForReadyArgument="None" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NTakeScreenshot ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBeforeScreenshot="{x:Null}" DisplayName="Take Screenshot 'Packet Loss %NameLast â€¦'" FileName="Data\packet.png" FileNameMode="[UiPath.UIAutomationNext.Enums.NFileNameMode.None]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,377" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_8" InScope="{x:Null}" InUiElement="{x:Null}" OutFile="{x:Null}" OutImage="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+              <uix:NTakeScreenshot.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="d1dNrvZcN0WFxDK0nzE2ZQ" DesignTimeRectangle="24, 265, 1568, 579" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='SECTION' /&gt;" Guid="319a39bb-d399-4602-9beb-588604a7f364" InformativeScreenshot="1d24ca0f7785f770bb9a9352ac281301.png" Reference="5ONVkL_RN0OTr2ac_SakJw/Ot1kNZq0RE62VvXPhWDFgQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTakeScreenshot.Target>
+            </uix:NTakeScreenshot>
+            <uix:NGoToUrl ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Go To URL - " sap:VirtualizedContainerService.HintSize="484,151" sap2010:WorkflowViewState.IdRef="NGoToUrl_5" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Url="https://10.0.0.1:3000/d/demo-dash/hypercare-demo?orgId=1&amp;from=now-4h&amp;to=now&amp;timezone=browser&amp;refresh=1m&amp;viewPanel=panel-59" Version="V5" />
+            <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="484,123" sap2010:WorkflowViewState.IdRef="Delay_16" />
+            <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+              <ui:CommentOut.Body>
+                <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="518,481" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:RepeatNumberOfTimesX DisplayName="Repeat Number of Times" sap:VirtualizedContainerService.HintSize="484,421" sap2010:WorkflowViewState.IdRef="RepeatNumberOfTimesX_1" NumberOfTimes="2" StartAt="1">
+                    <ui:RepeatNumberOfTimesX.Body>
+                      <ActivityAction x:TypeArguments="x:Int32">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentItem" />
+                        </ActivityAction.Argument>
+                        <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,231" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '10.0.0.49100(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="NClick_11" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="60" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" CVScreenId="e0813aab-687d-4126-ba45-443b1d3e3a13" ContentHash="LcH6EteI1ECQwTobzgSW3g" CvTextArea="49, 689, 81, 10" CvTextArgument="10.0.0.4:9100" CvType="Text" DesignTimeRectangle="51, 688, 78, 14" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='10.0.0.4:9100' tag='BUTTON' type='button' /&gt;" Guid="4b92c40d-7f19-44eb-9036-851fb228405e" InformativeScreenshot="ba9f5719fc03690a7918cec4fa5e3090.png" Reference="5ONVkL_RN0OTr2ac_SakJw/qVgT1EM6GUqL00P-q-O9GA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target CVScreenId="e0813aab-687d-4126-ba45-443b1d3e3a13" CvTextArea="30, 271, 89, 10" CvTextArgument="Overall CPU VMs" CvType="Text" DesignTimeRectangle="31, 270, 88, 16" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H2' type='' class='css-1fxx2s4' aaname='Overall CPU VMs' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Overall CPU VMs' /&gt;" Guid="c8778933-1566-45e0-8bfe-6617dcca6b0f" SearchSteps="FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NClick.Target>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </uix:NClick>
+                          <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="Delay_18" />
+                        </Sequence>
+                      </ActivityAction>
+                    </ui:RepeatNumberOfTimesX.Body>
+                  </ui:RepeatNumberOfTimesX>
+                </Sequence>
+              </ui:CommentOut.Body>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:CommentOut>
+            <Delay Duration="00:00:00" sap:VirtualizedContainerService.HintSize="484,123" sap2010:WorkflowViewState.IdRef="Delay_2" />
+            <uix:NSetFocus ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Set Focus 'Overall CPU VMs192.168.1â€¦'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,607" sap2010:WorkflowViewState.IdRef="NSetFocus_8" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+              <uix:NSetFocus.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="8cQLf6F5FU2616IhJEOdzQ" DesignTimeRectangle="24, 265, 1568, 579" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='SECTION' /&gt;" FuzzyAccuracy="1" FuzzySelectorArgument="&lt;webctrl tag='SECTION' type='' class='css-itdw1b-panel-container' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="ee749d95-0b99-4786-ab66-c1ee4d6e01f3" InformativeScreenshot="1495659110b5553397f29f8adb21210a.png" Reference="5ONVkL_RN0OTr2ac_SakJw/xdehZvvBzkWZdT_9tegJIg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="bf6d4470-ebeb-438d-b8a8-6b545e79087a" CvTextArea="30, 272, 89, 9" CvTextArgument="Overall CPU VMs" CvType="Text" DesignTimeRectangle="31, 270, 88, 16" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='H2' /&gt;" FuzzyAccuracy="1" FuzzySelectorArgument="&lt;webctrl tag='H2' type='' class='css-1fxx2s4' aaname='Overall CPU VMs' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Overall CPU VMs' /&gt;" Guid="e523127c-ca08-45b7-a684-f2a00a4274c1" SearchSteps="Selector, FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NSetFocus.Target>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NSetFocus>
+            <uix:NClick ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickType="Single" ContinueOnError="{x:Null}" CursorMotionType="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Click 'Overall CPU VMs'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,294" sap2010:WorkflowViewState.IdRef="NClick_15" InScope="{x:Null}" InUiElement="{x:Null}" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" UnblockInput="{x:Null}" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" CVScreenId="7c613eb2-ad36-43ea-8f0c-ce0c08715d36" ContentHash="T91lCljRI0aL2TU76mZdEg" CvTextArea="35, 321, 119, 14" CvTextArgument="Overall CPU VMs" CvType="Text" DesignTimeRectangle="37, 318, 117, 22" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='_ro_' tag='H2' /&gt;" Guid="0f363833-4c97-4cb0-ac4e-e682c620b53f" InformativeScreenshot="f81efc21a4dad693a47124485e5aa594.jpg" Reference="nygsrLDHckeuTLba4uJazA/J867x5JqakKdmc3EP1w6jA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="Verification target" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Target>
+                    <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" CVScreenId="7c613eb2-ad36-43ea-8f0c-ce0c08715d36" ContentHash="QKDZTHJSJ0KOdKaZvEtx9Q" CvTextArea="38, 353, 35, 14" CvTextArgument="100%" CvType="Text" DesignTimeRectangle="38, 354, 35, 12" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="20bc3b8c-8b8c-4dc6-b24a-eeb11f2beb7b" InformativeScreenshot="3b67cf9009dc7489e356785d5372f7d9.jpg" Reference="nygsrLDHckeuTLba4uJazA/CRJChFnvJUG2Ecj3asySog" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive" />
+                  </uix:VerifyExecutionOptions.Target>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NTakeScreenshot ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBeforeScreenshot="{x:Null}" DisplayName="Take Screenshot 'Overall CPU VMs192.168.1â€¦'" FileName="Data\ovr_cpu.png" FileNameMode="[UiPath.UIAutomationNext.Enums.NFileNameMode.None]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,377" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_16" InScope="{x:Null}" InUiElement="{x:Null}" OutFile="{x:Null}" OutImage="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+              <uix:NTakeScreenshot.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="cHs8xC_cqk-DkrzIV0BFBA" DesignTimeRectangle="28, 312, 1560, 528" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='SECTION' /&gt;" FuzzyAccuracy="1" FuzzySelectorArgument="&lt;webctrl tag='SECTION' type='' class='css-itdw1b-panel-container' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="ee749d95-0b99-4786-ab66-c1ee4d6e01f3" InformativeScreenshot="49ad6c59ff122efa2914cbb86cf78d09.jpg" Reference="nygsrLDHckeuTLba4uJazA/ycuHhfL2pU64hgSlJpJ4eQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="bf6d4470-ebeb-438d-b8a8-6b545e79087a" CvTextArea="30, 272, 89, 9" CvTextArgument="Overall CPU VMs" CvType="Text" DesignTimeRectangle="37, 318, 117, 22" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='H2' /&gt;" FuzzyAccuracy="1" FuzzySelectorArgument="&lt;webctrl tag='H2' type='' class='css-1fxx2s4' aaname='Overall CPU VMs' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Overall CPU VMs' /&gt;" Guid="e523127c-ca08-45b7-a684-f2a00a4274c1" SearchSteps="Selector, FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTakeScreenshot.Target>
+            </uix:NTakeScreenshot>
+            <uix:NGoToUrl ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Go To URL - " sap:VirtualizedContainerService.HintSize="484,151" sap2010:WorkflowViewState.IdRef="NGoToUrl_6" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Url="https://10.0.0.1:3000/d/demo-dash/hypercare-demo?orgId=1&amp;from=now-4h&amp;to=now&amp;timezone=browser&amp;refresh=1m&amp;viewPanel=panel-60" Version="V5" />
+            <Delay Duration="00:00:04" sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="Delay_10">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </Delay>
+            <uix:NSetFocus ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Set Focus 'Overall MEM VMs192.168.1â€¦'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="NSetFocus_4" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+              <uix:NSetFocus.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="4EykHbNfFkiYHHk8ySVXEw" DesignTimeRectangle="24, 265, 1568, 579" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='SECTION' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='SECTION' type='' class='css-itdw1b-panel-container' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="ccedaef5-d1dc-4db3-aefd-6b8285da0c29" InformativeScreenshot="05a5672121c10720e83d42978bf4f345.png" Reference="5ONVkL_RN0OTr2ac_SakJw/81mJthc4LE2qFfOJm4HY-Q" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="c4e4e94d-96cc-4efa-9996-61df344531a9" CvTextArea="30, 271, 92, 11" CvTextArgument="Overall MEM VMs" CvType="Text" DesignTimeRectangle="31, 270, 91, 16" ElementType="Text" FuzzyAccuracy="1" FuzzySelectorArgument="&lt;webctrl id='_r60_' tag='H2' type='' class='css-1fxx2s4' aaname='Overall MEM VMs' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Overall MEM VMs' /&gt;" Guid="ea95eb2b-74d0-4cb3-aabe-22a94a16b9e5" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NSetFocus.Target>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NSetFocus>
+            <uix:NClick ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickType="Single" ContinueOnError="{x:Null}" CursorMotionType="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Click 'DIV(2)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,1063" sap2010:WorkflowViewState.IdRef="NClick_14" InScope="{x:Null}" InUiElement="{x:Null}" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" UnblockInput="{x:Null}" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="2vpklDWuN0CHrAIXGufh5g" DesignTimeRectangle="43, 399, 51, 246" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='u-axis' idx='2' parentid=':rn:' tag='DIV' /&gt;" Guid="6532aacd-57cc-48d2-bd28-72e3ec402090" ImageBase64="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" InformativeScreenshot="ede115385347a610cf137d7e517fb7e1.png" Reference="nygsrLDHckeuTLba4uJazA/JsAV88rdn0-K7_Wt9sJ1fg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector, Image" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NTakeScreenshot ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBeforeScreenshot="{x:Null}" DisplayName="Take Screenshot 'Overall MEM VMs192.168.1â€¦'" FileName="Data\ovr_mem.png" FileNameMode="[UiPath.UIAutomationNext.Enums.NFileNameMode.None]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,377" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_10" InScope="{x:Null}" InUiElement="{x:Null}" OutFile="{x:Null}" OutImage="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+              <uix:NTakeScreenshot.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="4EykHbNfFkiYHHk8ySVXEw" DesignTimeRectangle="24, 265, 1568, 579" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='SECTION' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='SECTION' type='' class='css-itdw1b-panel-container' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="ccedaef5-d1dc-4db3-aefd-6b8285da0c29" InformativeScreenshot="05a5672121c10720e83d42978bf4f345.png" Reference="5ONVkL_RN0OTr2ac_SakJw/81mJthc4LE2qFfOJm4HY-Q" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="c4e4e94d-96cc-4efa-9996-61df344531a9" CvTextArea="30, 271, 92, 11" CvTextArgument="Overall MEM VMs" CvType="Text" DesignTimeRectangle="31, 270, 91, 16" ElementType="Text" FuzzyAccuracy="1" FuzzySelectorArgument="&lt;webctrl id='_r60_' tag='H2' type='' class='css-1fxx2s4' aaname='Overall MEM VMs' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Overall MEM VMs' /&gt;" Guid="ea95eb2b-74d0-4cb3-aabe-22a94a16b9e5" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTakeScreenshot.Target>
+            </uix:NTakeScreenshot>
+            <uix:NGoToUrl ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Go To URL - " sap:VirtualizedContainerService.HintSize="484,151" sap2010:WorkflowViewState.IdRef="NGoToUrl_1" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Url="https://10.0.0.1:3000/d/demo-dash/hypercare-demo?orgId=1&amp;from=now-4h&amp;to=now&amp;timezone=browser&amp;refresh=1m&amp;viewPanel=panel-57" Version="V5" />
+            <Delay Duration="00:00:01" sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="Delay_11">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </Delay>
+            <uix:NInjectJsScript ScriptOutput="{x:Null}" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="&quot;Status History&quot; to &quot;CPU History Status&quot;" ExecutionWorld="{x:Null}" sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="NInjectJsScript_1" InScope="{x:Null}" InUiElement="{x:Null}" InputParameter="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" ScriptCode="function(element) { element.textContent = 'CPU Status History'; }" Timeout="{x:Null}" Version="V5">
+              <uix:NInjectJsScript.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="l8iaLW0yT0ODUdmXThKkQg" DesignTimeRectangle="37, 277, 97, 22" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H2' aaname='Status History' /&gt;" Guid="f768d9cc-ade2-4e3d-a3b2-fe3627a06b3f" InformativeScreenshot="bdf6e2e4d5313e0c5420b8d8ae2bf24e.png" Reference="5ONVkL_RN0OTr2ac_SakJw/3ApaOVJ2IE-jLH9nQODNTA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NInjectJsScript.Target>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NInjectJsScript>
+            <uix:NSetFocus ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Set Focus 'Status History 50%50%+â€¦(2)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="NSetFocus_5" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+              <uix:NSetFocus.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="rTXOo_w-4EOotBbIADIULw" DesignTimeRectangle="24, 265, 1568, 579" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='SECTION' /&gt;" FuzzyAccuracy="1" FuzzySelectorArgument="&lt;webctrl tag='SECTION' type='' class='css-itdw1b-panel-container' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="8aca28f4-20aa-4c91-ad30-8e476d3efd43" InformativeScreenshot="afc844456b670da0abc6243601375c28.png" Reference="5ONVkL_RN0OTr2ac_SakJw/uSDvAtcBhk2TkA7Ha1NviA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="bdfeb35b-e5e5-407a-8e1b-8554682f1577" CvTextArea="30, 271, 74, 13" CvTextArgument="Status History" CvType="Text" DesignTimeRectangle="31, 270, 73, 16" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H2' type='' class='css-1fxx2s4' aaname='Status History' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Status History' /&gt;" Guid="6ed1413d-64e4-49ea-9e59-e662db3539a0" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NSetFocus.Target>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NSetFocus>
+            <uix:NGetText ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Get Text '22(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="NGetText_3" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" ScrapingOptions="{x:Null}" TextString="[strTeksSlide]" Timeout="{x:Null}" Version="V5" WordsInfo="{x:Null}">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" CVScreenId="4fe2ad98-4853-4dc9-8fc5-0cab54ea56cc" ContentHash="6JwnOf3z_06eR7pbCiQSUg" DesignTimeRectangle="955, 788, 38, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzyMatches="10000" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' css-selector='li:nth-last-child(2) &amp;gt; button' /&gt;" Guid="5d2abb25-10a6-4e5a-b54c-10decb8a9d31" InformativeScreenshot="50f921d6cd5ab0843696b4c092f5dd81.jpg" Reference="nygsrLDHckeuTLba4uJazA/UNkVE7EAaEuBD3XBYeZZzw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="None" />
+              </uix:NGetText.Target>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NGetText>
+            <Assign sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="Assign_16">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:Int32">[maxSlide]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:Int32">[CInt(strTeksSlide.Trim)]</InArgument>
+              </Assign.Value>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </Assign>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="484,175" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="{x:Null}" Message="[&quot;Total Slide CPU : &quot; + strTeksSlide]">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:LogMessage>
+            <uix:NTakeScreenshot ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBeforeScreenshot="{x:Null}" DisplayName="Take Screenshot 'Status History 50%50%+â€¦'" FileName="Data\hist_cpu_1.png" FileNameMode="[UiPath.UIAutomationNext.Enums.NFileNameMode.None]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,377" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_12" InScope="{x:Null}" InUiElement="{x:Null}" OutFile="{x:Null}" OutImage="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+              <uix:NTakeScreenshot.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="5GKUPaAWiES18WXGag78eg" DesignTimeRectangle="24, 265, 1568, 579" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='SECTION' /&gt;" FuzzyAccuracy="1" FuzzySelectorArgument="&lt;webctrl tag='SECTION' type='' class='css-itdw1b-panel-container' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="8e56b924-291e-4ed2-bfff-60bbf3e1e834" InformativeScreenshot="a5b141873fe401e9b84a999a1e82b93c.png" Reference="5ONVkL_RN0OTr2ac_SakJw/VvM1JvJMeEC__MnZqOYxAg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="bdfeb35b-e5e5-407a-8e1b-8554682f1577" CvTextArea="30, 271, 74, 13" CvTextArgument="Status History" CvType="Text" DesignTimeRectangle="31, 270, 73, 16" ElementType="Text" FuzzyAccuracy="1" FuzzySelectorArgument="&lt;webctrl tag='H2' type='' class='css-1fxx2s4' aaname='Status History' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Status History' /&gt;" Guid="74f92921-23fb-46ea-87af-bf19a031883b" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTakeScreenshot.Target>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NTakeScreenshot>
+            <ui:ForEach x:TypeArguments="x:Int32" CurrentIndex="{x:Null}" DisplayName="For Each currentNumber" sap:VirtualizedContainerService.HintSize="484,1453" sap2010:WorkflowViewState.IdRef="ForEach`1_2" MaxIterations="{x:Null}" Values="[System.Linq.Enumerable.Range(1, maxSlide - 1).ToArray()]">
+              <ui:ForEach.Body>
+                <ActivityAction x:TypeArguments="x:Int32">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="x:Int32" Name="currentNumber" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="450,1294" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_4">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="x:Int32">[cpu_Counter]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="x:Int32">[cpu_Counter+1]</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                    <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_10">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="x:String">[str_FileNameC]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="x:String">["hist_cpu_" + (cpu_Counter + 1).ToString + ".png"]</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                    <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_6">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="x:String">[str_FullPathC]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="x:String">[Path.Combine("Data",str_FileNameC)]</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                    <uix:NClick ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickType="Single" ContinueOnError="{x:Null}" CursorMotionType="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Click 'BUTTON(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,341" sap2010:WorkflowViewState.IdRef="NClick_2" InScope="{x:Null}" InUiElement="{x:Null}" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" UnblockInput="{x:Null}" Version="V5">
+                      <uix:NClick.Target>
+                        <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" CVScreenId="f3575fd4-c9cf-484c-a45b-a3c9ede9f7b0" ContentHash="PcCpv_I_TEuGkieyzIDmMw" DesignTimeRectangle="929, 816, 24, 18" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='next page' tag='BUTTON' type='button' /&gt;" Guid="16d94d98-8797-4411-941a-818d797b5755" InformativeScreenshot="57a3b03c691539a6aceb1010d3287450.png" Reference="5ONVkL_RN0OTr2ac_SakJw/-nGUuxCdsk2j02690KLx2w" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                      </uix:NClick.Target>
+                      <uix:NClick.VerifyOptions>
+                        <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                          <uix:VerifyExecutionOptions.Retry>
+                            <InArgument x:TypeArguments="x:Boolean" />
+                          </uix:VerifyExecutionOptions.Retry>
+                          <uix:VerifyExecutionOptions.Timeout>
+                            <InArgument x:TypeArguments="x:Double" />
+                          </uix:VerifyExecutionOptions.Timeout>
+                        </uix:VerifyExecutionOptions>
+                      </uix:NClick.VerifyOptions>
+                    </uix:NClick>
+                    <uix:NTakeScreenshot ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBeforeScreenshot="{x:Null}" DisplayName="Take Screenshot 'Status History 50%50%+â€¦'" FileName="[str_FullPathC]" FileNameMode="[UiPath.UIAutomationNext.Enums.NFileNameMode.None]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,368" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_13" InScope="{x:Null}" InUiElement="{x:Null}" OutFile="{x:Null}" OutImage="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+                      <uix:NTakeScreenshot.Target>
+                        <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="-VqUMc3HqkSSzETy8E0yMA" DesignTimeRectangle="24, 265, 1568, 579" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='SECTION' /&gt;" FuzzyAccuracy="1" FuzzySelectorArgument="&lt;webctrl tag='SECTION' type='' class='css-itdw1b-panel-container' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="2238d58d-0167-46f7-a2cd-a518450eba66" InformativeScreenshot="0a211219dfcd8e0afd38e3fa31b5d117.png" Reference="5ONVkL_RN0OTr2ac_SakJw/mpwI8NXq30q-ibvqHAEV-A" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                          <uix:TargetAnchorable.Anchors>
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                              <uix:Target CVScreenId="6979b0f3-fa53-44e4-980d-266602095b24" CvTextArea="30, 271, 74, 13" CvTextArgument="Status History" CvType="Text" DesignTimeRectangle="31, 270, 73, 16" ElementType="Text" FuzzyAccuracy="1" FuzzySelectorArgument="&lt;webctrl tag='H2' type='' class='css-1fxx2s4' aaname='Status History' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Status History' /&gt;" Guid="849565ab-6591-4e2e-b60a-449919587927" SearchSteps="FuzzySelector, CV" />
+                            </scg:List>
+                          </uix:TargetAnchorable.Anchors>
+                        </uix:TargetAnchorable>
+                      </uix:NTakeScreenshot.Target>
+                    </uix:NTakeScreenshot>
+                  </Sequence>
+                </ActivityAction>
+              </ui:ForEach.Body>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:ForEach>
+            <uix:NGoToUrl ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Go To URL - " sap:VirtualizedContainerService.HintSize="484,151" sap2010:WorkflowViewState.IdRef="NGoToUrl_7" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Url="https://10.0.0.1:3000/d/demo-dash/hypercare-demo?orgId=1&amp;from=now-4h&amp;to=now&amp;timezone=browser&amp;refresh=1m&amp;viewPanel=panel-70" Version="V5" />
+            <uix:NInjectJsScript ScriptOutput="{x:Null}" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="&quot;Status History&quot; to &quot;Memory History Status&quot;" ExecutionWorld="{x:Null}" sap:VirtualizedContainerService.HintSize="484,223" sap2010:WorkflowViewState.IdRef="NInjectJsScript_2" InScope="{x:Null}" InUiElement="{x:Null}" InputParameter="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" ScriptCode="function(element) { element.textContent = 'Memory Status History'; }" Timeout="{x:Null}" Version="V5">
+              <uix:NInjectJsScript.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="vgp76ZL3SUqRk_jo-nlQPQ" DesignTimeRectangle="37, 277, 97, 22" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H2' aaname='Status History' /&gt;" Guid="a4f5b748-1567-4c69-acb0-4a68cc98bc95" InformativeScreenshot="0893005173a1dced6454171848423140.png" Reference="5ONVkL_RN0OTr2ac_SakJw/ZOEpRAQWu0KtDHkRtGETzw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None" />
+              </uix:NInjectJsScript.Target>
+            </uix:NInjectJsScript>
+            <uix:NSetFocus ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Set Focus 'Status History 50%50%+â€¦(3)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,171" sap2010:WorkflowViewState.IdRef="NSetFocus_6" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+              <uix:NSetFocus.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="vdYXrBNQ4E2TFQc5-HjcXQ" DesignTimeRectangle="24, 220, 1568, 624" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='SECTION' /&gt;" Guid="848c2957-f43c-42cd-b203-02a96e3e29aa" InformativeScreenshot="b96c3f5f984e919a371cc2cdfdbec207.png" Reference="5ONVkL_RN0OTr2ac_SakJw/B5giyVVx1EiQ85pNBwCL7A" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NSetFocus.Target>
+            </uix:NSetFocus>
+            <uix:NGetText ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Get Text '22(2)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="NGetText_4" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" ScrapingOptions="{x:Null}" TextString="[strTeksSlide]" Timeout="{x:Null}" Version="V5" WordsInfo="{x:Null}">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" CVScreenId="633862c3-ee49-444d-aa55-9689afeb76be" ContentHash="F3XWOxrs7kKD4kNcAV6TdQ" DesignTimeRectangle="955, 788, 38, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' css-selector='li:nth-last-child(2) &amp;gt; button' /&gt;" Guid="5de8ad94-6d5c-4aa9-95db-8fed7d2f340d" InformativeScreenshot="deab4174c619cd59116c07435df9200a.jpg" Reference="nygsrLDHckeuTLba4uJazA/D1QTnB2lO0mMFqm7ic2fzQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="None" />
+              </uix:NGetText.Target>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NGetText>
+            <Assign sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="Assign_17">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:Int32">[maxSlide]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:Int32">[CInt(strTeksSlide.Trim)]</InArgument>
+              </Assign.Value>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </Assign>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="484,175" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="{x:Null}" Message="[&quot;Total Slide Memory : &quot; + strTeksSlide]">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:LogMessage>
+            <uix:NTakeScreenshot ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBeforeScreenshot="{x:Null}" DisplayName="Take Screenshot 'Status History 50%50%+â€¦(1)'" FileName="Data\hist_mem_1.png" FileNameMode="[UiPath.UIAutomationNext.Enums.NFileNameMode.None]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,377" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_14" InScope="{x:Null}" InUiElement="{x:Null}" OutFile="{x:Null}" OutImage="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+              <uix:NTakeScreenshot.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="XvFWkuWu40asxYOm0J1K7g" DesignTimeRectangle="24, 220, 1568, 624" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='SECTION' /&gt;" Guid="70269001-a6aa-431c-876c-f0f4b1cf409d" InformativeScreenshot="f37f878bf6c7f1d772f5ffabc16e87b8.png" Reference="5ONVkL_RN0OTr2ac_SakJw/ccX6PinFO0WW5iEPBPPs6g" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTakeScreenshot.Target>
+            </uix:NTakeScreenshot>
+            <ui:ForEach x:TypeArguments="x:Int32" CurrentIndex="{x:Null}" DisplayName="For Each currentNumber" sap:VirtualizedContainerService.HintSize="484,1624" sap2010:WorkflowViewState.IdRef="ForEach`1_3" MaxIterations="{x:Null}" Values="[System.Linq.Enumerable.Range(1, maxSlide - 1).ToArray()]">
+              <ui:ForEach.Body>
+                <ActivityAction x:TypeArguments="x:Int32">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="x:Int32" Name="currentNumber" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="450,1465" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_7">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="x:Int32">[mem_Counter]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="x:Int32">[mem_Counter+1]</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                    <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_8">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="x:String">[str_FileNameM]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="x:String">["hist_mem_" +(mem_Counter + 1).ToString + ".png"]</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                    <Assign sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_9">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="x:String">[str_FullPathM]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="x:String">[Path.Combine("Data",str_FileNameM)]</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                    <uix:NSetFocus ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Set Focus 'BUTTON(3)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,171" sap2010:WorkflowViewState.IdRef="NSetFocus_7" InScope="{x:Null}" InUiElement="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+                      <uix:NSetFocus.Target>
+                        <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" CVScreenId="9af0b1e0-2bb0-4113-a480-355d329b0b84" ContentHash="_wA2sWp0c0yMrnevHty9Iw" DesignTimeRectangle="929, 816, 24, 18" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='next page' tag='BUTTON' type='button' /&gt;" Guid="b939237a-0c87-4943-be05-59a51f97a36a" InformativeScreenshot="ba30184a7331e5bc8ecf2304dec2a993.png" Reference="5ONVkL_RN0OTr2ac_SakJw/X2d_ilPskEO3V03w0NhS8w" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                      </uix:NSetFocus.Target>
+                    </uix:NSetFocus>
+                    <uix:NClick ActivateBefore="True" AlterIfDisabled="{x:Null}" ClickType="Single" ContinueOnError="{x:Null}" CursorMotionType="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Click 'BUTTON(2)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,341" sap2010:WorkflowViewState.IdRef="NClick_3" InScope="{x:Null}" InUiElement="{x:Null}" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" UnblockInput="{x:Null}" Version="V5">
+                      <uix:NClick.Target>
+                        <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" CVScreenId="81193553-2a03-4236-9c8e-4bf4512a7da3" ContentHash="t4nenqCRCEWHT1MmL1RC8Q" DesignTimeRectangle="929, 816, 24, 18" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='next page' tag='BUTTON' type='button' /&gt;" Guid="08acc8b3-5ae8-4a22-830a-8e09b117c32b" InformativeScreenshot="c13ec1f956ae2a044cb9f150714c5e93.png" Reference="5ONVkL_RN0OTr2ac_SakJw/VlnkMUnlpEGWnS76vTNPoA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                      </uix:NClick.Target>
+                      <uix:NClick.VerifyOptions>
+                        <uix:VerifyExecutionOptions DisplayName="Verification target" Mode="Appears">
+                          <uix:VerifyExecutionOptions.Retry>
+                            <InArgument x:TypeArguments="x:Boolean" />
+                          </uix:VerifyExecutionOptions.Retry>
+                          <uix:VerifyExecutionOptions.Timeout>
+                            <InArgument x:TypeArguments="x:Double" />
+                          </uix:VerifyExecutionOptions.Timeout>
+                        </uix:VerifyExecutionOptions>
+                      </uix:NClick.VerifyOptions>
+                    </uix:NClick>
+                    <uix:NTakeScreenshot ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBeforeScreenshot="{x:Null}" DisplayName="Take Screenshot 'Status History 50%50%+â€¦(1)'" FileName="[str_FullPathM]" FileNameMode="[UiPath.UIAutomationNext.Enums.NFileNameMode.None]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,368" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_15" InScope="{x:Null}" InUiElement="{x:Null}" OutFile="{x:Null}" OutImage="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+                      <uix:NTakeScreenshot.Target>
+                        <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash/hypercare-demo" ContentHash="XvFWkuWu40asxYOm0J1K7g" DesignTimeRectangle="24, 220, 1568, 624" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='SECTION' /&gt;" Guid="70269001-a6aa-431c-876c-f0f4b1cf409d" InformativeScreenshot="f37f878bf6c7f1d772f5ffabc16e87b8.png" Reference="5ONVkL_RN0OTr2ac_SakJw/ccX6PinFO0WW5iEPBPPs6g" ScopeSelectorArgument="&lt;html app='msedge.exe' title='View panel - Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                      </uix:NTakeScreenshot.Target>
+                    </uix:NTakeScreenshot>
+                  </Sequence>
+                </ActivityAction>
+              </ui:ForEach.Body>
+            </ui:ForEach>
+            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" ContinueOnError="{x:Null}" DisplayName="Resize to 90%" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_9" InScope="{x:Null}" InteractionMode="HardwareEvents" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Shortcuts="[d(hk)][d(ctrl)][k(Num0)][u(ctrl)][u(hk)][d(hk)][d(ctrl)][k(Sub)][u(ctrl)][u(hk)]" ShortcutsArgument="{x:Null}" Version="V5">
+              <uix:NKeyboardShortcuts.DelayAfter>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NKeyboardShortcuts.DelayAfter>
+              <uix:NKeyboardShortcuts.DelayBefore>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NKeyboardShortcuts.DelayBefore>
+              <uix:NKeyboardShortcuts.DelayBetweenKeys>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NKeyboardShortcuts.DelayBetweenKeys>
+              <uix:NKeyboardShortcuts.DelayBetweenShortcuts>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NKeyboardShortcuts.DelayBetweenShortcuts>
+              <uix:NKeyboardShortcuts.InUiElement>
+                <InArgument x:TypeArguments="ui:UiElement" />
+              </uix:NKeyboardShortcuts.InUiElement>
+              <uix:NKeyboardShortcuts.OutUiElement>
+                <OutArgument x:TypeArguments="ui:UiElement" />
+              </uix:NKeyboardShortcuts.OutUiElement>
+              <uix:NKeyboardShortcuts.Timeout>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NKeyboardShortcuts.Timeout>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NKeyboardShortcuts>
+            <uix:NGoToUrl ContinueOnError="{x:Null}" DisplayName="Go To URL - " sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="NGoToUrl_10" InScope="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Url="https://10.0.0.1:3000/d/demo-dash-apps/hypercare-demo-app-level?orgId=1&amp;from=now-4h&amp;to=now&amp;timezone=browser&amp;refresh=1m" Version="V5">
+              <uix:NGoToUrl.DelayAfter>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NGoToUrl.DelayAfter>
+              <uix:NGoToUrl.DelayBefore>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NGoToUrl.DelayBefore>
+              <uix:NGoToUrl.InUiElement>
+                <InArgument x:TypeArguments="ui:UiElement" />
+              </uix:NGoToUrl.InUiElement>
+              <uix:NGoToUrl.Timeout>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NGoToUrl.Timeout>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NGoToUrl>
+            <uix:NMouseScroll ContinueOnError="{x:Null}" CursorMotionType="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="NMouseScroll_3" InScope="{x:Null}" InteractionMode="HardwareEvents" KeyModifiers="{x:Null}" MovementUnits="30" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Version="V5">
+              <uix:NMouseScroll.DelayAfter>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NMouseScroll.DelayAfter>
+              <uix:NMouseScroll.DelayBefore>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NMouseScroll.DelayBefore>
+              <uix:NMouseScroll.InUiElement>
+                <InArgument x:TypeArguments="ui:UiElement" />
+              </uix:NMouseScroll.InUiElement>
+              <uix:NMouseScroll.OutUiElement>
+                <OutArgument x:TypeArguments="ui:UiElement" />
+              </uix:NMouseScroll.OutUiElement>
+              <uix:NMouseScroll.Timeout>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NMouseScroll.Timeout>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NMouseScroll>
+            <uix:NInjectJsScript ScriptOutput="{x:Null}" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Inject Js Script 'CPU - API Management'" ExecutionWorld="{x:Null}" sap:VirtualizedContainerService.HintSize="484,57" sap2010:WorkflowViewState.IdRef="NInjectJsScript_6" InScope="{x:Null}" InUiElement="{x:Null}" InputParameter="[GlobalVariablesNamespace.GlobalVariables.groupIndex.ToString]" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" ScriptCode="function(element, input) {&#xA;    var layouts = document.querySelectorAll('.react-grid-layout');&#xA;    var targetGrid = layouts[1]; &#xA;    var items = Array.from(targetGrid.children);&#xA;    &#xA;    // Kita batasi sampai 4 wrapper saja (index 0 sampai 3)&#xA;    var maxWrappers = 4;&#xA;&#xA;    for (var g = 0; g &lt; maxWrappers; g++) {&#xA;        var start = g * 7;&#xA;        var elementsToGroup = items.slice(start, start + 7);&#xA;&#xA;        if (elementsToGroup.length &gt; 0) {&#xA;            var wrapper = document.createElement('div');&#xA;            var wrapperId = (g === 0) ? 'uipath-wrapper' : 'uipath-wrapper' + (g + 1);&#xA;            wrapper.id = wrapperId;&#xA;            &#xA;            wrapper.style.position = 'relative';&#xA;            wrapper.style.display = 'block';&#xA;            wrapper.style.backgroundColor = '#11171c'; &#xA;            wrapper.style.height = '490px'; &#xA;            wrapper.style.width = '100%';&#xA;            wrapper.style.zIndex = '999';&#xA;&#xA;            // Ambil koordinat awal elemen judul untuk jadi patokan pemotongan (offset)&#xA;            var offsetTop = elementsToGroup[0].offsetTop;&#xA;&#xA;            elementsToGroup[0].parentNode.insertBefore(wrapper, elementsToGroup[0]);&#xA;            &#xA;            elementsToGroup.forEach(function(el, index) {&#xA;                // PAKSA KONTEN NAIK KE DALAM WRAPPER&#xA;                // Kita ambil nilai transform aslinya&#xA;                var style = window.getComputedStyle(el);&#xA;                var matrix = new WebKitCSSMatrix(style.transform);&#xA;                &#xA;                // Geser posisi Y elemen ke atas sebanyak offsetTop&#xA;                var newY = matrix.m42 - offsetTop;&#xA;                var newX = matrix.m41;&#xA;                &#xA;                el.style.transform = 'translate(' + newX + 'px, ' + newY + 'px)';&#xA;                el.style.zIndex = '1000';&#xA;                &#xA;                wrapper.appendChild(el);&#xA;            });&#xA;        }&#xA;    }&#xA;}" Timeout="{x:Null}" Version="V5">
+              <uix:NInjectJsScript.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash-apps/hypercare-demo-app-level" ContentHash="Wr4dbR6__ESatAvfD78FSQ" DesignTimeRectangle="39, 319, 177, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H2' aaname='CPU - API Management' /&gt;" Guid="d40b0d98-627f-4cbf-a2af-b459f5862705" InformativeScreenshot="0bfb8f4e811f4a2187cce4bb82e987b2.png" Reference="nygsrLDHckeuTLba4uJazA/249nsD8NfkKZOG-eNt9NdA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Hypercare Demo - App-Level - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None" />
+              </uix:NInjectJsScript.Target>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NInjectJsScript>
+            <uix:NTakeScreenshot ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBeforeScreenshot="{x:Null}" DisplayName="Take Screenshot 'CPU - APPLINK'" FileName="Data\api.png" FileNameMode="[UiPath.UIAutomationNext.Enums.NFileNameMode.None]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,377" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_25" InScope="{x:Null}" InUiElement="{x:Null}" OutFile="{x:Null}" OutImage="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+              <uix:NTakeScreenshot.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash-apps/hypercare-demo-app-level" ContentHash="KVU7FdlvjUycpuVYFsQq6w" DesignTimeRectangle="26, 288, 856, 450" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='uipath-wrapper' tag='DIV' /&gt;" Guid="8b103d81-387a-4959-bb8e-4dcec10d644d" InformativeScreenshot="e31e866970eb04af6998763a1186838d.png" Reference="nygsrLDHckeuTLba4uJazA/a6cbl0ct_kCszqx7VXg8Ig" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Hypercare Demo - App-Level - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTakeScreenshot.Target>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NTakeScreenshot>
+            <uix:NTakeScreenshot ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBeforeScreenshot="{x:Null}" DisplayName="Take Screenshot 'CPU - APPLINK'" FileName="Data\cms.png" FileNameMode="[UiPath.UIAutomationNext.Enums.NFileNameMode.None]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,377" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_26" InScope="{x:Null}" InUiElement="{x:Null}" OutFile="{x:Null}" OutImage="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+              <uix:NTakeScreenshot.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash-apps/hypercare-demo-app-level" DesignTimeRectangle="30, 316, 848, 242" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='uipath-wrapper2' tag='DIV' /&gt;" Guid="8b103d81-387a-4959-bb8e-4dcec10d644d" InformativeScreenshot="2a5c7192dd3f8adc146d7aacb2cc1220.png" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Hypercare Demo - App-Level - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTakeScreenshot.Target>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NTakeScreenshot>
+            <uix:NTakeScreenshot ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DelayBeforeScreenshot="{x:Null}" DisplayName="Take Screenshot 'CPU - APPLINK'" FileName="Data\applink.png" FileNameMode="[UiPath.UIAutomationNext.Enums.NFileNameMode.None]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,377" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_27" InScope="{x:Null}" InUiElement="{x:Null}" OutFile="{x:Null}" OutImage="{x:Null}" OutUiElement="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Timeout="{x:Null}" Version="V5">
+              <uix:NTakeScreenshot.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash-apps/hypercare-demo-app-level" DesignTimeRectangle="30, 316, 848, 242" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='uipath-wrapper3' tag='DIV' /&gt;" Guid="8b103d81-387a-4959-bb8e-4dcec10d644d" InformativeScreenshot="2a5c7192dd3f8adc146d7aacb2cc1220.png" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Hypercare Demo - App-Level - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTakeScreenshot.Target>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NTakeScreenshot>
+            <uix:NTakeScreenshot ContinueOnError="{x:Null}" DelayBeforeScreenshot="{x:Null}" DisplayName="Take Screenshot 'CPU - APPLINK'" FileName="Data\pce.png" FileNameMode="[UiPath.UIAutomationNext.Enums.NFileNameMode.None]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,377" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_28" InScope="{x:Null}" OutImage="{x:Null}" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Version="V5">
+              <uix:NTakeScreenshot.DelayAfter>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NTakeScreenshot.DelayAfter>
+              <uix:NTakeScreenshot.DelayBefore>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NTakeScreenshot.DelayBefore>
+              <uix:NTakeScreenshot.InUiElement>
+                <InArgument x:TypeArguments="ui:UiElement" />
+              </uix:NTakeScreenshot.InUiElement>
+              <uix:NTakeScreenshot.OutFile>
+                <OutArgument x:TypeArguments="upr:ILocalResource" />
+              </uix:NTakeScreenshot.OutFile>
+              <uix:NTakeScreenshot.OutUiElement>
+                <OutArgument x:TypeArguments="ui:UiElement" />
+              </uix:NTakeScreenshot.OutUiElement>
+              <uix:NTakeScreenshot.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.1/d/demo-dash-apps/hypercare-demo-app-level" DesignTimeRectangle="30, 316, 848, 242" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='uipath-wrapper4' tag='DIV' /&gt;" Guid="8b103d81-387a-4959-bb8e-4dcec10d644d" InformativeScreenshot="2a5c7192dd3f8adc146d7aacb2cc1220.png" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Hypercare Demo - App-Level - NOC Dashboards - Dashboards - Grafana' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTakeScreenshot.Target>
+              <uix:NTakeScreenshot.Timeout>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NTakeScreenshot.Timeout>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NTakeScreenshot>
+            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" ContinueOnError="{x:Null}" DisplayName="Resize to 100%" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,48" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_10" InScope="{x:Null}" InteractionMode="HardwareEvents" ScopeIdentifier="1194ea42-b70a-4e7d-8738-2974d3544aa6" Shortcuts="[d(hk)][d(ctrl)][k(Num0)][u(ctrl)][u(hk)]" ShortcutsArgument="{x:Null}" Version="V5">
+              <uix:NKeyboardShortcuts.DelayAfter>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NKeyboardShortcuts.DelayAfter>
+              <uix:NKeyboardShortcuts.DelayBefore>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NKeyboardShortcuts.DelayBefore>
+              <uix:NKeyboardShortcuts.DelayBetweenKeys>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NKeyboardShortcuts.DelayBetweenKeys>
+              <uix:NKeyboardShortcuts.DelayBetweenShortcuts>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NKeyboardShortcuts.DelayBetweenShortcuts>
+              <uix:NKeyboardShortcuts.InUiElement>
+                <InArgument x:TypeArguments="ui:UiElement" />
+              </uix:NKeyboardShortcuts.InUiElement>
+              <uix:NKeyboardShortcuts.OutUiElement>
+                <OutArgument x:TypeArguments="ui:UiElement" />
+              </uix:NKeyboardShortcuts.OutUiElement>
+              <uix:NKeyboardShortcuts.Timeout>
+                <InArgument x:TypeArguments="x:Double" />
+              </uix:NKeyboardShortcuts.Timeout>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NKeyboardShortcuts>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 1616, 868" BrowserType="Edge" ContentHash="YHbYxIG71kW02jGVepzC9g" IconBase64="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" InformativeScreenshot="42d92d47c9c5648fe800ce89505886b8.jpg" Reference="nygsrLDHckeuTLba4uJazA/MzXyL6s77EiD4rFqDivh2Q" Selector="&lt;html app='msedge.exe' title='Hypercare Demo - NOC Dashboards - Dashboards - Grafana' /&gt;" Url="https://10.0.0.1:3000/d/demo-dash/hypercare-demo?orgId=1&amp;from=now-4h&amp;to=now&amp;timezone=browser&amp;refresh=1m" Version="V2">
+          <uix:TargetApp.Arguments>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.Arguments>
+          <uix:TargetApp.WorkingDirectory>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.WorkingDirectory>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

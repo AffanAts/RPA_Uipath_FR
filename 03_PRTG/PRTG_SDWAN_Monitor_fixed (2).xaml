@@ -1,0 +1,539 @@
+﻿<Activity mc:Ignorable="sap sap2010" x:Class="PRTG_SDWAN_Monitor_fixed__2_" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:sd2="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:uwah="clr-namespace:UiPath.Web.Activities.Http;assembly=UiPath.Web.Activities" xmlns:uwahm="clr-namespace:UiPath.Web.Activities.Http.Models;assembly=UiPath.Web.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>UiPath.Web.Activities.Http.Models</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>Microsoft.VisualBasic.CompilerServices</x:String>
+      <x:String>Microsoft</x:String>
+      <x:String>Microsoft.Win32.SafeHandles</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>System.Net</x:String>
+      <x:String>System.Globalization</x:String>
+      <x:String>System.Configuration.Assemblies</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.CodeDom.Compiler</x:String>
+      <x:String>System.Buffers</x:String>
+      <x:String>System.Buffers.Text</x:String>
+      <x:String>System.Buffers.Binary</x:String>
+      <x:String>System.Threading</x:String>
+      <x:String>System.Threading.Tasks</x:String>
+      <x:String>System.Threading.Tasks.Sources</x:String>
+      <x:String>System.Text</x:String>
+      <x:String>System.Text.Unicode</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Security.Principal</x:String>
+      <x:String>System.Security.Permissions</x:String>
+      <x:String>System.Security.Cryptography</x:String>
+      <x:String>System.Runtime</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Runtime.Remoting</x:String>
+      <x:String>System.Runtime.ExceptionServices</x:String>
+      <x:String>System.Runtime.ConstrainedExecution</x:String>
+      <x:String>System.Runtime.Versioning</x:String>
+      <x:String>System.Runtime.Loader</x:String>
+      <x:String>System.Runtime.Intrinsics</x:String>
+      <x:String>System.Runtime.Intrinsics.Wasm</x:String>
+      <x:String>System.Runtime.Intrinsics.Arm</x:String>
+      <x:String>System.Runtime.Intrinsics.X86</x:String>
+      <x:String>System.Runtime.InteropServices</x:String>
+      <x:String>System.Runtime.InteropServices.ObjectiveC</x:String>
+      <x:String>System.Runtime.InteropServices.Marshalling</x:String>
+      <x:String>System.Runtime.InteropServices.ComTypes</x:String>
+      <x:String>System.Runtime.CompilerServices</x:String>
+      <x:String>System.Resources</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Reflection.Metadata</x:String>
+      <x:String>System.Reflection.Emit</x:String>
+      <x:String>System.IO.Enumeration</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Diagnostics.SymbolStore</x:String>
+      <x:String>System.Diagnostics.Contracts</x:String>
+      <x:String>System.Diagnostics.CodeAnalysis</x:String>
+      <x:String>System.Diagnostics.Tracing</x:String>
+      <x:String>System.Collections.Concurrent</x:String>
+      <x:String>Internal</x:String>
+      <x:String>System.CodeDom</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.CSharp</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Linq.Expressions.Interpreter</x:String>
+      <x:String>System.Dynamic</x:String>
+      <x:String>UiPath.Workflow.Runtime</x:String>
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.Tracking</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Statements.Tracking</x:String>
+      <x:String>System.Activities.Runtime</x:String>
+      <x:String>System.Activities.Runtime.DurableInstancing</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>System.Activities.ParallelTracking</x:String>
+      <x:String>System.Activities.Hosting</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Persistence</x:String>
+      <x:String>System.Activities.DurableInstancing</x:String>
+      <x:String>System.ComponentModel.Design.Serialization</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>System.Security.Authentication.ExtendedProtection</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.Timers</x:String>
+      <x:String>System.ComponentModel.Design</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Schema</x:String>
+      <x:String>System.Xml.Xsl</x:String>
+      <x:String>System.Xml.Xsl.Runtime</x:String>
+      <x:String>System.Xml.XPath</x:String>
+      <x:String>System.Xml.Resolvers</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>Microsoft.CodeAnalysis</x:String>
+      <x:String>Microsoft.VisualBasic.FileIO</x:String>
+      <x:String>System.Security.Authentication</x:String>
+      <x:String>System.Net.Cache</x:String>
+      <x:String>System.Net.NetworkInformation</x:String>
+      <x:String>System.Net.Security</x:String>
+      <x:String>System.Net.Sockets</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Web.Activities.Http</x:String>
+      <x:String>UiPath.Sdk.Activities</x:String>
+      <x:String>UiPath.Sdk.Activities.DependencyInjection.Contracts</x:String>
+      <x:String>UiPath.Sdk.Activities.DependencyInjection</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext</x:String>
+      <x:String>UiPath.Vision</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualStudio.Validation</AssemblyReference>
+      <AssemblyReference>System.Security.Cryptography</AssemblyReference>
+      <AssemblyReference>System.Security.Principal.Windows</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.Process</AssemblyReference>
+      <AssemblyReference>System.IO.MemoryMappedFiles</AssemblyReference>
+      <AssemblyReference>Microsoft.Win32.Registry</AssemblyReference>
+      <AssemblyReference>System.IO.Pipes</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.Net.Primitives</AssemblyReference>
+      <AssemblyReference>System.Net.HttpListener</AssemblyReference>
+      <AssemblyReference>System.Net.WebProxy</AssemblyReference>
+      <AssemblyReference>System.Net.NameResolution</AssemblyReference>
+      <AssemblyReference>System.Net.WebHeaderCollection</AssemblyReference>
+      <AssemblyReference>System.Net.WebClient</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Net.Requests</AssemblyReference>
+      <AssemblyReference>System.Net.ServicePoint</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Threading.AccessControl</AssemblyReference>
+      <AssemblyReference>System.Threading</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Vision.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>System.Threading.Tasks.Parallel</AssemblyReference>
+      <AssemblyReference>System.Text.Encoding.CodePages</AssemblyReference>
+      <AssemblyReference>System.Text.Encodings.Web</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Security.Claims</AssemblyReference>
+      <AssemblyReference>System.Security.Cryptography.Pkcs</AssemblyReference>
+      <AssemblyReference>System.Security.Cryptography.ProtectedData</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Text.Json</AssemblyReference>
+      <AssemblyReference>System.Windows.Forms.Design</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Runtime.CompilerServices.VisualC</AssemblyReference>
+      <AssemblyReference>System.Windows.Forms</AssemblyReference>
+      <AssemblyReference>System.Resources.Writer</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>Microsoft.PowerShell.Commands.Diagnostics</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.PerformanceCounter</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.TraceSource</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.EventLog</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.DiagnosticSource</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.FileVersionInfo</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.TextWriterTraceListener</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.StackTrace</AssemblyReference>
+      <AssemblyReference>System.Collections.Concurrent</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+      <AssemblyReference>System.Net.Security</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Private.Xml.Linq</AssemblyReference>
+      <AssemblyReference>System.Xml.XPath.XDocument</AssemblyReference>
+      <AssemblyReference>Microsoft.CodeAnalysis.Features</AssemblyReference>
+      <AssemblyReference>System.Net.NetworkInformation</AssemblyReference>
+      <AssemblyReference>System.Net.Ping</AssemblyReference>
+      <AssemblyReference>System.Net.Sockets</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Vision</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap:VirtualizedContainerService.HintSize="821,7404" sap2010:WorkflowViewState.IdRef="Sequence_139">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="uwahm:HttpResponseSummary" Name="objHttpResponse" />
+      <Variable x:TypeArguments="sd2:DataTable" Name="dt_Mapping" />
+      <Variable x:TypeArguments="x:String" Name="strHtmlResponse" />
+      <Variable x:TypeArguments="x:String" Name="strDataset_Internet" />
+      <Variable x:TypeArguments="x:String" Name="strDataset_MPLS" />
+      <Variable x:TypeArguments="x:String" Name="strReport" />
+      <Variable x:TypeArguments="x:Int32" Name="int_Internet_Up" />
+      <Variable x:TypeArguments="x:Int32" Name="int_Internet_Down" />
+      <Variable x:TypeArguments="x:Int32" Name="int_Internet_Paused" />
+      <Variable x:TypeArguments="x:Int32" Name="int_MPLS_Up" />
+      <Variable x:TypeArguments="x:Int32" Name="int_MPLS_Down" />
+      <Variable x:TypeArguments="x:Int32" Name="int_MPLS_Paused" />
+      <Variable x:TypeArguments="x:String" Name="currentRow__HeaderStart__" />
+      <Variable x:TypeArguments="sd2:DataRow" Name="CurrentRow" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Always]" DisplayName="Edge DASHBOARD DEMO BANK  PRTG (PRTG-CUSTOMER3(1)" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="792,1707" sap2010:WorkflowViewState.IdRef="NApplicationCard_4" InteractionMode="DebuggerApi" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.Always]" ScopeGuid="12d28337-4d4a-40ef-b1da-f2b308623afb" Version="V2" WindowResize="Maximize">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,428" sap2010:WorkflowViewState.IdRef="Sequence_117">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NTakeScreenshot DisplayName="Take Screenshot 'svg mapsvg'" FileName="Data\prtg.png" FileNameMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,368" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_4" ScopeIdentifier="12d28337-4d4a-40ef-b1da-f2b308623afb" Version="V5">
+              <uix:NTakeScreenshot.Target>
+                <uix:TargetAnchorable BrowserURL="10.0.0.3/public/mapshow_simple.htm" ContentHash="w6EmWksYbk-56IH4vZX8tQ" DesignTimeRectangle="12, 169, 1233, 693" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='mapsvg' tag='svg' /&gt;" Guid="3c88d8e1-090b-43b7-b65e-f1da5ab03ac9" InformativeScreenshot="1d2b34d42d7b867308269e88b00257c6.jpg" Reference="nygsrLDHckeuTLba4uJazA/bIKpTBriMUyroK7A2UB8vw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='DASHBOARD DEMO BANK | PRTG (PRTG-CUSTOMER3) manged by TIM NMS' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTakeScreenshot.Target>
+            </uix:NTakeScreenshot>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 1616, 868" BrowserType="Edge" ContentHash="amofijNN9kidYY_sTwqe7A" IconBase64="iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAABLPSURBVGhDvZkHVFRn2sdxld5rTNmT1SSbRLp0QQUMKtKkqBQRu0ajslZEmiAwdMQSjRhLRI0mmqBRUYGpzDAwvcNQxBaTfB+7STb7bUzm/533DoMwCdn9dv32Oed/eM+9d+b+f8/zvO9772Bi8hzCJWVd9vT6T+nu11TDHq19Tz0YA/Bg9MODoYUHoxceTA08WSp4shWYcZMz/Nala9o/0KqvWnt7hxl/138s3FI2Zrs38bXe7Y91PvTH8KI/gCd9CJ6MwRHzfXBn9MKd2QMPpgoeLCU82TJ4sqXw7hDDhyuAL48Pvw7WU/dzH4psfTz+MzBuKe9me18bHPaj/zdm0r+GL/0JCIA3/QG8KIAhIwAN3CkABTxYegBPtkQPwO2GP5+LgC42QoRtCGZ+Mvzy8oRs43s+l7DxDAnz+VT7OID+Lfzpw/Cj/xcFMGqeMQQvxj14Ue3TR7WOHkCtF0s+BkAM7w4hBTCzk4dgAR3BgjaEiVsQLmtGKP3kY4eZbz6/ikzbdaQxoP1bHTEfQP8L/Ol/hqECPoxH8GEQAL15T0PfM3rgwdDAnUEAFJT0ABJ4skXw4gjhw+VjZmcHArqYFMAcyXUKYL7yIhaqPtJ5lq5qNPbyfw7PE1xREP2vCKR/B332iXl99mcynlAA3iMAnoy+MQDEvAruTCVlfgZTDneWDB4sAiCEF0cwAsBDUHcbQgR3MVt8A5HyK1iguojY3g8R23sSUe0lWmNP/3T4NCm0QfQf8AyAZH8Y/gSA8RVmMr6ED+MhvBn34cXopwD0raOmzM9gEOMGyTGDKaXkwRZRED7cTvjz2QjsYlAAYSIC8CmilBcR03MK8doPkDTQgERV+XdWLzu8auzvN8O3SaENof8NzwBI+/yZMu9HmX8yCkBax4vKPsm8oe8NxmVjNB7Ai9OFmbwOBPANADdHAC5gkcYAcAjLhqqxtLf4B2OPE4bXCb6ImA8eBfj+VwC+hC/jIXyoyWvofY2+dZiqkYwT05JR48+kbyNfLg/+nSwEUgC3MVt8HeHSTxGtPo3YnhNI0B7FksEapA7RkPmwCEm8jf+4nV7bdaxxFv3v0AMQ80TfIZD+FwRQ7fPNKMBMqv8H4cXshydTv2GRNV8/aQ3mDTIGEMCb0wk/HgFoRYigBWGi63hHfgELlGdGAI4gZaAWaUPlyHxYiFVP9iLqTNxVY8+jYes5Kyyk/e+6WfT/oQBC6D8gmP4dgujfIpD+Zz0AgwCQ9iGrz/0xAFoKwJ1MVkp6oxOJmgMdPPhyOyiAWYIvqOzrAU5T5pMHqpE2VIK0oVJkPsrHmic7se6rLbqpQVN/fYkN+PT+Y5L98QDfjwAMw6P5Pl4/K8e0RiGmnRRi2ocCTDvJxxsfi/H2LfUYANlvArizJFT/+3R0wI/HRHD3LYSJmjFX8gkipRcRrWpEXM9hJPbVYskgDWlD+5H1aA8xj3e/WYcV0qVDxt5NXkzZmh1K/xHPAH6g5H75AV4qb4fD1o9gt/kj2G27CIftl+C464peOy7DcfsFOG49C5c/ncHvD93BG58Jf2F6rDxYZBJ3w6eDCz8eHUH821QFZguv4B3ZWSxQnkKs5n0k91Ug9V4xlt/fi6yHO7D+q80UwLvfrIHXxrfH79hB174eDqU/hQHC+7Nv4LjzCmw2n4dt9hXY7WyG/e4v4LC3BQ77bsMx/w6cCu7CmdIdOBe0wCXvJpz3fg7n7U1w29uEN74Q/cK8O0sMD7YQnuwu+HawEMBrRTD/BmYLP0O4+BKiZKcQrTyGOM1BJGorsaS/BOlD+yiAtV9uwvona7Hxq1VYqUx+PGr+pZSt2WEj5oNb/4ZXagWw3nwJ1n/6HDY7voDtnhbY5bbCPp8BhyI2HIs74HiAC6cDXDiX8eBSxoVzaQdcDrDgWtIO1/134Zp3HS7bm/By7Q28TR/fTiT7nmw+1UIBvDsUwBzBZUSIz1MAC+QnEKepR3JfGZb252P5vZ1YcT8bqx9twoYna7DxyQps+joDLwa56OeCX5NGG0b/CSGtf4dTfjustjXDescN2Oy+DZtcOmzzObAv4sG+pBsOZUI40sRwqpDCqVIK5yopXKqkcK0Ww6VKCNfKLrjSuHArZcGtpBWuuZ9javGVUQiq/9md8OFwMLOjDQG8FgTzr2O24CIiRGcQJTmOhfKjiFHWIrHnAJb25SJ9cAeyHmzF6gdrsfbhKmz8Mh2bvkrFojOh+hUptP2pjph3LmLDcvtNWO68DaucdtjkcWBTyIdtsQB2pVLYl8tgX6mAY5UKTjVqONVq4FxHpIZLnRqu9Uq41ingWiuBW7UQbhU8uJUx4VpwE1NLmykID5YAXmwevNls+HbQ4c+9jWD+VcwRnkek6ATmS45gkaIOccpyLFYXIrV/NzIGtmHF0HujAOsfZWDD42VYJV/02OSllG3Zs+k/wbVMCIsdd2C5qxVWe1mwyufBukgAmxIpbMvksKOpYF+pgX2VBg41PXCs7YVTXS+c6rVwPqiFy8FeuDZo4drQA9cGDdwOKuFWJ8EL1d14gcaBW1ELXmm4A08WF95sFnw5bfDjtCCI9xmCOq9iTvcZRIo+wHxxPRZKahCnKEWiOg9LenchrW8LMgfWYeXQOqx5sALrH6VRABseLdaZ+B3ni2Zc+ArmO9thsZsBixwOLPP5sCoSwbpEBptSJWzL1bCt0MCusgf2Vb2wr+6FQ60WjnV9cKonIhB9cGnog+uhPrhVi7+3TS87aRW5artVRNZOu7SSsy7773zrWngLf7zSAR82AzM5t+DHuYFg3mWEdF4aATiG+eI6LBRXIF5RiETVbqRodiNVuxXp2vXI7F+FrMFMrH2Qig2PUggATGbd/KvOtlAA891smOd0wCKvC5aFYlgVy2B9QAnrMjVsyjWwreiFbWUv7CgALexrtKMQjgTiYB+ca3vwyuaPvhxdHYzCLrXw3NSym/BhtWAm+zr8OVcR2PExQjtPY07XcUR212OeoBbR4mLEywuQqNyJJeotSO1ZjwztGmT2ZyFrMAOrBpdi7YNkrHsQDxPPi1/DbA8X5jmdsNjXDYsCMSz3y2BZooRVqQrWpWpYl/fAhtbzmxD2e9pgN2dTm7Fp47BbVnjh7eZ2+LGbEcC5hOCOcwjrPIW5XUcR2V2DKCENC0XFWCTOQ4JsB5KUf8IS1Qak9azEcm0qVvQvxcqBZKweXIy19+Nh8uoHD2CWw4dZbjfM88QwL5TBYr8SliUqWJZqYFWmlwHCpqLnFxB2730Oq4jc743NThRvnP1C58f6BEGc0wjinEJY53HM4R9BeNdBzBcUI1pcgBjxLsTLdiJZuQnJyg1I1RCANGT2pWLlQApWDyZg7b1YmDhX9cI0VwizfSKYFUhhXqiE+X4lLErUsDyg1kOMgPwahO2uNlhHFcHcJ+28sdGJwqPuTH8A6ywC2WcQzDmFWdzjmNNZh0h+Cebxi7BQuBsxomzESzZjsXQDkmSrkarJREZPKjK1KcjqS8LqgVisGVwEE3uaBqa5IpjmSWFWIIdZoQLmRSqYF6ufQRyYAGJfJ6yjCmC9iAbT1+flGBudKF7buqcpgHUaQexGhHCOIpRTg7ncMkTyCjGvcx+i+LsRLdiGWNEmLJasQqJ0JZYoMpCqWooMTRIye+KQpY1BumjesMmUXAmm5ElhmieDaYECZoVKmBGA/c8g7MvUeKtejdBjKoQeV2HGIQ2caUpYxVfCOqYCNnF1BGCXsdGJwsbz9bBA5vsIZh5ECPsQBTCbU4IIbh7mdeYgir8T0d1bECtYhwRRFhKlWViqWIZURSLS1Yl6gN4YRBz1vWoyeZ8cU/JkmJIvpwBMC1UUANH8E0o03FagtUsGiVQClUJKiYzbeCI0nG9B9J5zsFl8GKavv7PD2OhEMW13emMQo14PwKxCKJtGAYRzcjCPtwcLOjdjUdcGxArWIEG0AoniVCRLU7FMnoA0ZQIyVDFYro7WWb9k8arJ5H0yUBD5CkzJV8K0QAmfegU+4Sgx2N+Le/29UCtlkEmEkI6IjMmxewO91DWXb3Phm1EuMDY6Ufheow0H0WsRzKxBCLMCYaz9mMPOQzh7F+ZxdyCK9x6i+asRJ8hCXHc6FovSkCRORLI4AUulsUiTL0TUmQA69WWT9oqfTs6TY3KekgJIaZRCrVKir1cNsVhESS6TQK2SQ6WUUVIr5ZBLxRCLBJT6tWoolQrExcWsMDZrHK+siy0PbD+IIHoNQhjFCGUUIIxZiDmsvZjL2o7IjmzM523Ews5ViOnKRHx3OhK6lyBJlIAUSTwFkNK94Nn78aTt3OHf7VNgcp4CyY1S3BvQUoaJcZlYAJVChu4uHq5+ehmnT57A6Q9PUGNBVyd1TiomEELIZWKqGvFxsVnjHI8JMzfHV/1bq3SBbTQEtZcihF6IUMY+hDFyMJe1gwKYx9mI+dw1mN+RhWheOmL5KUjoTsbi7gQkCeOQyFvwg9WLFmN+ocg4Tf9drgKe1XIq83KZFBKxiDJGDLbdvY2aShpKi4tQfqCYEhnXVlWA3nZ3FEIiJhASKOWSH99884/eY40bggAE3Cl+GthWiuD2/Qhpz0MofS/CGLswl7UNEayNmMci5ldiQUcGornLENeVgviuRCQKErCoJeqx5TjzJAIysyfvU+AyQzTaNsSQUi4Fr4OFKloZKsoOUBDVFeWUyJgcI2M+jwOFTAKZWEhVol+rQdO5M7zxN3kWTuGeywLvFDwNad+HWe05CG3fhTDGTsxlbkIEaz3msVbhHfYqLOCkI5q7BLGdiYjnx+sCq/0nfpmPPCzVDQ1o9W0jIQD6Sdp09jTKSvZThgmIAYCMDVW52PQRdS35DPksgSCtFDorZIHxfcbG79eGl888t04bfGvLD7PpWzCX8S4imOsQyVyNKPZyRLFTdeHN8Y89c30aLada/vaPWoeaed8PDvSNZl8PIcCRQ/VUpseaHwtBKy3BsSOHIJcawPXz4d5AH6prapuN7/P/EpaWltZ0JnOYrCzSkewTQxJRNw4frPtNAHLuSEM9ZZx8hnyWSKNS4C6TpzOzf+EN4/s993jrzTd9ZBLhzySDBunngAQnPzhGTVqD4bHmyV9y7lTjB9TmZqgcEYERiYRwX39WZ+6eWG58z+cawcFB76iVMp1ULNSRClAbllhA9fXtW19QfT52Ao8VOXf39s0xAPoKEAiSgNnbL8Au+QPYxtUPT3Z+/dd/jPonY4rjtDDzP8z+5T8/AgL8I4gBUgUCoO9nPQQxcaHpLA7sLxxtJUPvk2OXLjZBqZCMmh/bRuQ7DQCUko7DNrZ22NJ3eeMkS6ffnpRjwuKtmHLbiFytY0wNHGOqYflm9PiKTp8+7W2JqPsnuVSkk0mEOkMLEEMGU9c/v4qjhw6irrqS0vuHG3Dj2udQyMTjrnvWQmSXFsJj/UfjAOySjsE+8X1Kdouqh23Cc0TWYdvoZtMjss2mh2ebTw/PtgpYc9UmZAvdbmHZsH1Mrc4hthZEBMBhUZVuiuMfxlfS3Nzcou1uy0N9Gwl+fmbm2TNPb48SYkEXmO2tYNJbIRZ2UccMz0hjAfSTWI5WdieclzVOCGC/+CjsFx+B/eLDsE8gOgSH+AY4xB+EQxxRPRxi6yjzBgArzyW//h+b+rqaK/f6e38WC7t+NLQBaR9i7NaNa/jwxHE01NWMVoCMybGWG9chH+l3w+plWEYbLrbCLuXEcwOwDdsuMvY9GhHhc+PJM5BY2PVUKhboVAqpjsOiU61CNjKy2lSWl44TOUbOvX+kAR1sxsgjhX43Jk+w83MuPTcAMgeMPY+LSZMm/e7Sx+eF2h4VyeJTetsdYlJHJutEKxAROUdAqmjlYLTfpZ6jyOPIxRss2KU0PheAf2jeEO4zZvj3apQ/8Xmcp5W00p9IlqsrynXE3EQbGTlXU1mhX6EqaOji86BRq+D73vnnAmAze+fEbfNrsXRJyvqPz58jWf25srz06YhZncHsM/N6VVfoq1NZQSpRgksXmpBW+hlsl5z8twDsY+t1Fm/F/msbYICf39raqoofG2qrSWafEpAqWtnPVbSykWqMqIKGyooKVNBoaKitQW1NDWZtqIdt0vuwNZj/FwDs5pc8nuw0/d/a9Exeefll/+wt73HJs9Dh+lpq5RlpG1INHRmTY+QcuSab1ojf57FBXozM1zXDOvEIZVZv/rhe/wDAblHFMNkHjL38W+Hp4Z64ckXmJ/m5e4dIJchLDBEZ5xcUfb2y6Nj3HgV3dZP2yjEpVwHyYkS93e2VwnxzK6wyL8Au4RDsyMZFlETMH4X9CKBt2mnYRub1kY3M+N7PNUxNTa3c3Nzeev216RFEZGxqamo5ekFAZrZJxim6yXbu8KQcyVMCYXhNJe/aZru7Yb6LB8tsBhy23fnphfea/zI1vZ497ib/YvwvF8NZFSslksIAAAAASUVORK5CYII=" InformativeScreenshot="80df4322ffb071b51f35c79c1e4aa0d1.jpg" Reference="nygsrLDHckeuTLba4uJazA/j7WfdRqgh02Ek7PxBLOk8Q" Selector="&lt;html app='msedge.exe' title='DASHBOARD DEMO BANK | PRTG (PRTG-CUSTOMER3) manged by TIM NMS' /&gt;" Url="https://10.0.0.3/public/mapshow_simple.htm?id=63921&amp;mapid=00000000-0000-0000-0000-000000000000" Version="V2">
+          <uix:TargetApp.Arguments>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.Arguments>
+          <uix:TargetApp.WorkingDirectory>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.WorkingDirectory>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+    <uwah:NetHttpRequest BasicAuthPassword="{x:Null}" BasicAuthSecurePassword="{x:Null}" BasicAuthUsername="{x:Null}" BinaryPayload="{x:Null}" ClientCertPassword="{x:Null}" ClientCertPath="{x:Null}" ClientCertSecurePassword="{x:Null}" Cookies="{x:Null}" CustomNegotiatedAuthCredentials="{x:Null}" FilePath="{x:Null}" FormData="{x:Null}" Headers="{x:Null}" LocalFiles="{x:Null}" OAuthToken="{x:Null}" OutputFileName="{x:Null}" OutputFileTargetFolder="{x:Null}" Parameters="{x:Null}" PathResource="{x:Null}" ProxyConfiguration="{x:Null}" ResourceFiles="{x:Null}" TextPayload="{x:Null}" AuthenticationType="None" ContinueOnError="False" DisableSslVerification="True" DisplayName="[HTTP] GET PRTG Map" EnableCookies="True" FileOverwrite="AutoRename" FollowRedirects="True" FormDataParts="[New List(Of UiPath.Web.Activities.Http.Models.FormDataPart)() From {&#xA;                New UiPath.Web.Activities.Http.Models.FileFormDataPart(),&#xA;                New UiPath.Web.Activities.Http.Models.BinaryFormDataPart(),&#xA;                New UiPath.Web.Activities.Http.Models.TextFormDataPart()&#xA;            }]" sap:VirtualizedContainerService.HintSize="792,1584" sap2010:WorkflowViewState.IdRef="NetHttpRequest_11" InitialDelay="500" MaxRedirects="3" MaxRetryAfterDelay="30000" Method="GET" Multiplier="2" PreferRetryAfterValue="True" RequestBodyType="None" RequestUrl="https://10.0.0.3/public/mapshow_simple.htm?id=63921&amp;mapid=00000000-0000-0000-0000-000000000000" Result="[objHttpResponse]" RetryCount="3" RetryPolicyType="Basic" RetryStatusCodes="[New List(Of System.Net.HttpStatusCode)() From {System.Net.HttpStatusCode.RequestTimeout, System.Net.HttpStatusCode.TooManyRequests, System.Net.HttpStatusCode.InternalServerError, System.Net.HttpStatusCode.BadGateway, System.Net.HttpStatusCode.ServiceUnavailable, System.Net.HttpStatusCode.GatewayTimeout}]" SaveRawRequestResponse="False" SaveResponseAsFile="False" TextPayloadContentType="application/json" TextPayloadEncoding="UTF-8" TlsProtocol="Automatic" UseJitter="True" UseOsNegotiatedAuthCredentials="True">
+      <uwah:NetHttpRequest.TimeoutInMiliseconds>
+        <InArgument x:TypeArguments="s:Nullable(x:Int32)">
+          <Literal x:TypeArguments="s:Nullable(x:Int32)" Value="10000" />
+        </InArgument>
+      </uwah:NetHttpRequest.TimeoutInMiliseconds>
+    </uwah:NetHttpRequest>
+    <Assign DisplayName="Extract HTML body" sap:VirtualizedContainerService.HintSize="792,175" sap2010:WorkflowViewState.IdRef="Assign_102">
+      <Assign.To>
+        <OutArgument x:TypeArguments="x:String">[strHtmlResponse]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="x:String">[objHttpResponse.TextContent]</InArgument>
+      </Assign.Value>
+    </Assign>
+    <If Condition="[Not String.IsNullOrEmpty(strHtmlResponse) AndAlso RegularExpressions.Regex.Matches(strHtmlResponse, &quot;data-dataset='([^']+)'&quot;).Count &gt;= 2]" DisplayName="[Guard] 2+ donuts found?" sap:VirtualizedContainerService.HintSize="792,3915" sap2010:WorkflowViewState.IdRef="If_12">
+      <If.Then>
+        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="790,2835" sap2010:WorkflowViewState.IdRef="Sequence_128">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="756,2775" sap2010:WorkflowViewState.IdRef="Sequence_127">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="722,2692" sap2010:WorkflowViewState.IdRef="Sequence_126">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="688,2609" sap2010:WorkflowViewState.IdRef="Sequence_125">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="654,2526" sap2010:WorkflowViewState.IdRef="Sequence_124">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="620,2443" sap2010:WorkflowViewState.IdRef="Sequence_123">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="586,2360" sap2010:WorkflowViewState.IdRef="Sequence_122">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="552,2277" sap2010:WorkflowViewState.IdRef="Sequence_121">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="518,2194" sap2010:WorkflowViewState.IdRef="Sequence_120">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="484,2111" sap2010:WorkflowViewState.IdRef="Sequence_119">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <Sequence DisplayName="Parse Donuts" sap:VirtualizedContainerService.HintSize="450,2028" sap2010:WorkflowViewState.IdRef="Sequence_118">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <Assign DisplayName="Extract INTERNET dataset" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_103">
+                                <Assign.To>
+                                  <OutArgument x:TypeArguments="x:String">[strDataset_Internet]</OutArgument>
+                                </Assign.To>
+                                <Assign.Value>
+                                  <InArgument x:TypeArguments="x:String">[RegularExpressions.Regex.Matches(strHtmlResponse, "data-dataset='([^']+)'")(0).Groups(1).Value]</InArgument>
+                                </Assign.Value>
+                              </Assign>
+                              <Assign DisplayName="Extract MPLS dataset" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_104">
+                                <Assign.To>
+                                  <OutArgument x:TypeArguments="x:String">[strDataset_MPLS]</OutArgument>
+                                </Assign.To>
+                                <Assign.Value>
+                                  <InArgument x:TypeArguments="x:String">[RegularExpressions.Regex.Matches(strHtmlResponse, "data-dataset='([^']+)'")(1).Groups(1).Value]</InArgument>
+                                </Assign.Value>
+                              </Assign>
+                              <Assign DisplayName="INTERNET Up" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_105">
+                                <Assign.To>
+                                  <OutArgument x:TypeArguments="x:Int32">[int_Internet_Up]</OutArgument>
+                                </Assign.To>
+                                <Assign.Value>
+                                  <InArgument x:TypeArguments="x:Int32">[(From m In RegularExpressions.Regex.Matches(strDataset_Internet, "#([a-fA-F0-9]+)\s*:\s*(\d+)") Where Equals(CObj(((m.Groups(1).Value.ToLower()))), "b4cc38") Select Conversions.ToInteger(m.Groups(2).Value)).Sum()]</InArgument>
+                                </Assign.Value>
+                              </Assign>
+                              <Assign DisplayName="INTERNET Down" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_106">
+                                <Assign.To>
+                                  <OutArgument x:TypeArguments="x:Int32">[int_Internet_Down]</OutArgument>
+                                </Assign.To>
+                                <Assign.Value>
+                                  <InArgument x:TypeArguments="x:Int32">[(From m In RegularExpressions.Regex.Matches(strDataset_Internet, "#([a-fA-F0-9]+)\s*:\s*(\d+)") Where Equals(CObj(((m.Groups(1).Value.ToLower()))), "d71920") Select Conversions.ToInteger(m.Groups(2).Value)).Sum()]</InArgument>
+                                </Assign.Value>
+                              </Assign>
+                              <Assign DisplayName="INTERNET Paused" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_107">
+                                <Assign.To>
+                                  <OutArgument x:TypeArguments="x:Int32">[int_Internet_Paused]</OutArgument>
+                                </Assign.To>
+                                <Assign.Value>
+                                  <InArgument x:TypeArguments="x:Int32">[(From m In RegularExpressions.Regex.Matches(strDataset_Internet, "#([a-fA-F0-9]+)\s*:\s*(\d+)") Where Equals(CObj(((m.Groups(1).Value.ToLower()))), "447fc1") Select Conversions.ToInteger(m.Groups(2).Value)).Sum()]</InArgument>
+                                </Assign.Value>
+                              </Assign>
+                              <Assign DisplayName="MPLS Up" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_108">
+                                <Assign.To>
+                                  <OutArgument x:TypeArguments="x:Int32">[int_MPLS_Up]</OutArgument>
+                                </Assign.To>
+                                <Assign.Value>
+                                  <InArgument x:TypeArguments="x:Int32">[(From m In RegularExpressions.Regex.Matches(strDataset_MPLS, "#([a-fA-F0-9]+)\s*:\s*(\d+)") Where Equals(CObj(((m.Groups(1).Value.ToLower()))), "b4cc38") Select Conversions.ToInteger(m.Groups(2).Value)).Sum()]</InArgument>
+                                </Assign.Value>
+                              </Assign>
+                              <Assign DisplayName="MPLS Down" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_109">
+                                <Assign.To>
+                                  <OutArgument x:TypeArguments="x:Int32">[int_MPLS_Down]</OutArgument>
+                                </Assign.To>
+                                <Assign.Value>
+                                  <InArgument x:TypeArguments="x:Int32">[(From m In RegularExpressions.Regex.Matches(strDataset_MPLS, "#([a-fA-F0-9]+)\s*:\s*(\d+)") Where Equals(CObj(((m.Groups(1).Value.ToLower()))), "d71920") Select Conversions.ToInteger(m.Groups(2).Value)).Sum()]</InArgument>
+                                </Assign.Value>
+                              </Assign>
+                              <Assign DisplayName="MPLS Paused" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_110">
+                                <Assign.To>
+                                  <OutArgument x:TypeArguments="x:Int32">[int_MPLS_Paused]</OutArgument>
+                                </Assign.To>
+                                <Assign.Value>
+                                  <InArgument x:TypeArguments="x:Int32">[(From m In RegularExpressions.Regex.Matches(strDataset_MPLS, "#([a-fA-F0-9]+)\s*:\s*(\d+)") Where Equals(CObj(((m.Groups(1).Value.ToLower()))), "447fc1") Select Conversions.ToInteger(m.Groups(2).Value)).Sum()]</InArgument>
+                                </Assign.Value>
+                              </Assign>
+                              <Assign DisplayName="Build Report" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_111">
+                                <Assign.To>
+                                  <OutArgument x:TypeArguments="x:String">[strReport]</OutArgument>
+                                </Assign.To>
+                                <Assign.Value>
+                                  <InArgument x:TypeArguments="x:String">[String.Format("*SDWAN Monitoring Demo Bank*{0}{0}INTERNET{0}Up: {1}{0}Down: {2}{0}Paused: {3}{0}{0}MPLS{0}Up: {4}{0}Down: {5}{0}Paused: {6}", Environment.NewLine, int_Internet_Up, int_Internet_Down, int_Internet_Paused, int_MPLS_Up, int_MPLS_Down, int_MPLS_Paused)]</InArgument>
+                                </Assign.Value>
+                              </Assign>
+                              <ui:LogMessage DisplayName="[Log] Report" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="LogMessage_21" Level="Info" Message="[strReport]" />
+                              <ui:WriteTextFile File="{x:Null}" Output="{x:Null}" DisplayName="Write PRTG Report to file" FileName="Data\\PRTG_Report.txt" sap:VirtualizedContainerService.HintSize="416,195" sap2010:WorkflowViewState.IdRef="WriteTextFile_3" Text="[strReport]" />
+                            </Sequence>
+                          </Sequence>
+                        </Sequence>
+                      </Sequence>
+                    </Sequence>
+                  </Sequence>
+                </Sequence>
+              </Sequence>
+            </Sequence>
+          </Sequence>
+        </Sequence>
+      </If.Then>
+      <If.Else>
+        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="790,950" sap2010:WorkflowViewState.IdRef="Sequence_138">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="756,890" sap2010:WorkflowViewState.IdRef="Sequence_137">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="722,830" sap2010:WorkflowViewState.IdRef="Sequence_136">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="654,747" sap2010:WorkflowViewState.IdRef="Sequence_135">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="620,664" sap2010:WorkflowViewState.IdRef="Sequence_134">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="586,581" sap2010:WorkflowViewState.IdRef="Sequence_133">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="552,498" sap2010:WorkflowViewState.IdRef="Sequence_132">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="518,415" sap2010:WorkflowViewState.IdRef="Sequence_131">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="484,332" sap2010:WorkflowViewState.IdRef="Sequence_130">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,249" sap2010:WorkflowViewState.IdRef="Sequence_129">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ui:LogMessage DisplayName="[Log] ERROR â€” Parse failed" sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="LogMessage_22" Level="Error" Message="[&quot;PRTG parse error: fewer than 2 data-dataset blocks found. &quot; &amp; &quot;Response length: &quot; &amp; strHtmlResponse.Length.ToString() &amp; &quot; chars.&quot;]" />
+                          </Sequence>
+                        </Sequence>
+                      </Sequence>
+                    </Sequence>
+                  </Sequence>
+                </Sequence>
+              </Sequence>
+            </Sequence>
+          </Sequence>
+        </Sequence>
+      </If.Else>
+    </If>
+  </Sequence>
+</Activity>

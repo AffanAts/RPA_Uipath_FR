@@ -1,0 +1,243 @@
+
+		<div class="opmGridTitle">
+		<div id="ember11158" class="ember-view opm_widget_header">
+	<div class="opm_widget_title">
+					<span class="wid_subTitle" data-bindattr-12953="12953"></span>
+		<div class="widget_name twoLinesHdr" title="Memory Utilization" data-bindattr-12949="12949">
+			Memory Utilization
+		</div>
+	</div>
+	<div class="dashboardWidgetIcons">
+		<div>
+			<div>
+				<i class="icon-ccw widget_refresh" title="Refresh" data-ember-action="12951"></i>
+
+							
+
+				<i class="icon-down-dir widget_expand" title="Expand View" data-ember-action="12952"></i>
+
+								<i class="icon-trash" title="Delete" style="color:#DCDDDE;"></i>
+			</div>
+		</div>
+	</div>
+</div>
+		</div>
+		<div class="content" id="dashWidgetContent" style="height: 387px;">
+			<div data-widgetid="1509" data-bindattr-11159="11159" data-widgetname="Memory Utilization" data-bindattr-11160="11160" data-widgettype="TopN" data-bindattr-11161="11161" id="widget1509" data-bindattr-11162="11162" class="ut minMaxWidget"><div id="ember12948" class="ember-view">
+<div id="ember12955" class="ember-view">
+<div class="grid-container border-row line-height-4 pt-xs">
+	<div class="grid-row border-bottom border-color mb-xs pb-xs">
+			<div class="grid-col">
+				<div class="bold">Device Name</div>
+			</div>
+			<div class="grid-col">
+				<div class="title overflow-hidden pl-none" title="Min">Min
+						(%)
+				</div>
+			</div>
+			<div class="grid-col">
+				<div class="title pl-none" title="Max">Max
+						(%)
+				</div>
+			</div>
+			<div class="grid-col">
+				<div class="bold">Avg 
+			</div>
+				(%)
+			</div>
+	</div>
+		<div class="grid-row border-bottom border-color mb-xs pb-xs">
+				<div class="grid-col">
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-064&quot;,&quot;Value&quot;:&quot;90&quot;}" data-bindattr-12963="12963" class="utrow cursorPointer opmToolTipDesc" onclick="opm_topnLinkClickEvent(&quot;widget.name.topnmem&quot;,&quot;SRV-303&quot;,{&quot;min&quot;:&quot;90&quot;,&quot;max&quot;:&quot;90&quot;,&quot;displayName&quot;:&quot;SRV-064&quot;,&quot;name&quot;:&quot;SRV-303&quot;,&quot;value&quot;:90,&quot;text&quot;:&quot;SRV-064&quot;,&quot;statusClass&quot;:&quot;utrow opmToolTipDesc severity_1&quot;,&quot;volumeTxt&quot;:&quot;&quot;,&quot;suffixText&quot;:&quot;&quot;,&quot;tooltipData&quot;:&quot;{\&quot;Name\&quot;:\&quot;SRV-064\&quot;,\&quot;Value\&quot;:\&quot;90\&quot;}&quot;},1509,{&quot;criticalValue&quot;:80,&quot;attentionValue&quot;:60});" data-bindattr-12964="12964">SRV-064</div>
+				</div>
+			<div class="grid-col">
+					<div>90</div>
+			</div>
+			<div class="grid-col">
+					<div>90</div>
+			</div>
+			<div class="grid-col">
+				<div class="severity-container">
+					<div>
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-064&quot;,&quot;Value&quot;:&quot;90&quot;}" data-bindattr-12958="12958" class="utrow opmToolTipDesc severity_1" data-bindattr-12959="12959" data-value="90" data-bindattr-12960="12960" style="width: 90%;"></div>
+					</div>
+					<span style="" data-bindattr-12961="12961">90</span>
+				</div>
+			</div>
+		</div>
+		<div class="grid-row border-bottom border-color mb-xs pb-xs">
+				<div class="grid-col">
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-004&quot;,&quot;Value&quot;:&quot;89&quot;}" data-bindattr-12973="12973" class="utrow cursorPointer opmToolTipDesc" onclick="opm_topnLinkClickEvent(&quot;widget.name.topnmem&quot;,&quot;SRV-304&quot;,{&quot;min&quot;:&quot;89&quot;,&quot;max&quot;:&quot;89&quot;,&quot;displayName&quot;:&quot;SRV-004&quot;,&quot;name&quot;:&quot;SRV-304&quot;,&quot;value&quot;:89,&quot;text&quot;:&quot;SRV-004&quot;,&quot;statusClass&quot;:&quot;utrow opmToolTipDesc severity_1&quot;,&quot;volumeTxt&quot;:&quot;&quot;,&quot;suffixText&quot;:&quot;&quot;,&quot;tooltipData&quot;:&quot;{\&quot;Name\&quot;:\&quot;SRV-004\&quot;,\&quot;Value\&quot;:\&quot;89\&quot;}&quot;},1509,{&quot;criticalValue&quot;:80,&quot;attentionValue&quot;:60});" data-bindattr-12974="12974">SRV-004</div>
+				</div>
+			<div class="grid-col">
+					<div>89</div>
+			</div>
+			<div class="grid-col">
+					<div>89</div>
+			</div>
+			<div class="grid-col">
+				<div class="severity-container">
+					<div>
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-004&quot;,&quot;Value&quot;:&quot;89&quot;}" data-bindattr-12968="12968" class="utrow opmToolTipDesc severity_1" data-bindattr-12969="12969" data-value="89" data-bindattr-12970="12970" style="width: 89%;"></div>
+					</div>
+					<span style="" data-bindattr-12971="12971">89</span>
+				</div>
+			</div>
+		</div>
+		<div class="grid-row border-bottom border-color mb-xs pb-xs">
+				<div class="grid-col">
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-007&quot;,&quot;Value&quot;:&quot;86&quot;}" data-bindattr-12983="12983" class="utrow cursorPointer opmToolTipDesc" onclick="opm_topnLinkClickEvent(&quot;widget.name.topnmem&quot;,&quot;SRV-305&quot;,{&quot;min&quot;:&quot;86&quot;,&quot;max&quot;:&quot;86&quot;,&quot;displayName&quot;:&quot;SRV-007&quot;,&quot;name&quot;:&quot;SRV-305&quot;,&quot;value&quot;:86,&quot;text&quot;:&quot;SRV-007&quot;,&quot;statusClass&quot;:&quot;utrow opmToolTipDesc severity_1&quot;,&quot;volumeTxt&quot;:&quot;&quot;,&quot;suffixText&quot;:&quot;&quot;,&quot;tooltipData&quot;:&quot;{\&quot;Name\&quot;:\&quot;SRV-007\&quot;,\&quot;Value\&quot;:\&quot;86\&quot;}&quot;},1509,{&quot;criticalValue&quot;:80,&quot;attentionValue&quot;:60});" data-bindattr-12984="12984">SRV-007</div>
+				</div>
+			<div class="grid-col">
+					<div>86</div>
+			</div>
+			<div class="grid-col">
+					<div>86</div>
+			</div>
+			<div class="grid-col">
+				<div class="severity-container">
+					<div>
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-007&quot;,&quot;Value&quot;:&quot;86&quot;}" data-bindattr-12978="12978" class="utrow opmToolTipDesc severity_1" data-bindattr-12979="12979" data-value="86" data-bindattr-12980="12980" style="width: 86%;"></div>
+					</div>
+					<span style="" data-bindattr-12981="12981">86</span>
+				</div>
+			</div>
+		</div>
+		<div class="grid-row border-bottom border-color mb-xs pb-xs">
+				<div class="grid-col">
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-066&quot;,&quot;Value&quot;:&quot;86&quot;}" data-bindattr-12993="12993" class="utrow cursorPointer opmToolTipDesc" onclick="opm_topnLinkClickEvent(&quot;widget.name.topnmem&quot;,&quot;SRV-065&quot;,{&quot;min&quot;:&quot;86&quot;,&quot;max&quot;:&quot;86&quot;,&quot;displayName&quot;:&quot;SRV-066&quot;,&quot;name&quot;:&quot;SRV-065&quot;,&quot;value&quot;:86,&quot;text&quot;:&quot;SRV-066&quot;,&quot;statusClass&quot;:&quot;utrow opmToolTipDesc severity_1&quot;,&quot;volumeTxt&quot;:&quot;&quot;,&quot;suffixText&quot;:&quot;&quot;,&quot;tooltipData&quot;:&quot;{\&quot;Name\&quot;:\&quot;SRV-066\&quot;,\&quot;Value\&quot;:\&quot;86\&quot;}&quot;},1509,{&quot;criticalValue&quot;:80,&quot;attentionValue&quot;:60});" data-bindattr-12994="12994">SRV-066</div>
+				</div>
+			<div class="grid-col">
+					<div>86</div>
+			</div>
+			<div class="grid-col">
+					<div>86</div>
+			</div>
+			<div class="grid-col">
+				<div class="severity-container">
+					<div>
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-066&quot;,&quot;Value&quot;:&quot;86&quot;}" data-bindattr-12988="12988" class="utrow opmToolTipDesc severity_1" data-bindattr-12989="12989" data-value="86" data-bindattr-12990="12990" style="width: 86%;"></div>
+					</div>
+					<span style="" data-bindattr-12991="12991">86</span>
+				</div>
+			</div>
+		</div>
+		<div class="grid-row border-bottom border-color mb-xs pb-xs">
+				<div class="grid-col">
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-128&quot;,&quot;Value&quot;:&quot;86&quot;}" data-bindattr-13003="13003" class="utrow cursorPointer opmToolTipDesc" onclick="opm_topnLinkClickEvent(&quot;widget.name.topnmem&quot;,&quot;SRV-306&quot;,{&quot;min&quot;:&quot;86&quot;,&quot;max&quot;:&quot;86&quot;,&quot;displayName&quot;:&quot;SRV-128&quot;,&quot;name&quot;:&quot;SRV-306&quot;,&quot;value&quot;:86,&quot;text&quot;:&quot;SRV-128&quot;,&quot;statusClass&quot;:&quot;utrow opmToolTipDesc severity_1&quot;,&quot;volumeTxt&quot;:&quot;&quot;,&quot;suffixText&quot;:&quot;&quot;,&quot;tooltipData&quot;:&quot;{\&quot;Name\&quot;:\&quot;SRV-128\&quot;,\&quot;Value\&quot;:\&quot;86\&quot;}&quot;},1509,{&quot;criticalValue&quot;:80,&quot;attentionValue&quot;:60});" data-bindattr-13004="13004">SRV-128</div>
+				</div>
+			<div class="grid-col">
+					<div>86</div>
+			</div>
+			<div class="grid-col">
+					<div>86</div>
+			</div>
+			<div class="grid-col">
+				<div class="severity-container">
+					<div>
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-128&quot;,&quot;Value&quot;:&quot;86&quot;}" data-bindattr-12998="12998" class="utrow opmToolTipDesc severity_1" data-bindattr-12999="12999" data-value="86" data-bindattr-13000="13000" style="width: 86%;"></div>
+					</div>
+					<span style="" data-bindattr-13001="13001">86</span>
+				</div>
+			</div>
+		</div>
+		<div class="grid-row border-bottom border-color mb-xs pb-xs">
+				<div class="grid-col">
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-096&quot;,&quot;Value&quot;:&quot;85&quot;}" data-bindattr-13013="13013" class="utrow cursorPointer opmToolTipDesc" onclick="opm_topnLinkClickEvent(&quot;widget.name.topnmem&quot;,&quot;SRV-095&quot;,{&quot;min&quot;:&quot;85&quot;,&quot;max&quot;:&quot;85&quot;,&quot;displayName&quot;:&quot;SRV-096&quot;,&quot;name&quot;:&quot;SRV-095&quot;,&quot;value&quot;:85,&quot;text&quot;:&quot;SRV-096&quot;,&quot;statusClass&quot;:&quot;utrow opmToolTipDesc severity_1&quot;,&quot;volumeTxt&quot;:&quot;&quot;,&quot;suffixText&quot;:&quot;&quot;,&quot;tooltipData&quot;:&quot;{\&quot;Name\&quot;:\&quot;SRV-096\&quot;,\&quot;Value\&quot;:\&quot;85\&quot;}&quot;},1509,{&quot;criticalValue&quot;:80,&quot;attentionValue&quot;:60});" data-bindattr-13014="13014">SRV-096</div>
+				</div>
+			<div class="grid-col">
+					<div>85</div>
+			</div>
+			<div class="grid-col">
+					<div>85</div>
+			</div>
+			<div class="grid-col">
+				<div class="severity-container">
+					<div>
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-096&quot;,&quot;Value&quot;:&quot;85&quot;}" data-bindattr-13008="13008" class="utrow opmToolTipDesc severity_1" data-bindattr-13009="13009" data-value="85" data-bindattr-13010="13010" style="width: 85%;"></div>
+					</div>
+					<span style="" data-bindattr-13011="13011">85</span>
+				</div>
+			</div>
+		</div>
+		<div class="grid-row border-bottom border-color mb-xs pb-xs">
+				<div class="grid-col">
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-127&quot;,&quot;Value&quot;:&quot;83&quot;}" data-bindattr-13023="13023" class="utrow cursorPointer opmToolTipDesc" onclick="opm_topnLinkClickEvent(&quot;widget.name.topnmem&quot;,&quot;SRV-139&quot;,{&quot;min&quot;:&quot;83&quot;,&quot;max&quot;:&quot;83&quot;,&quot;displayName&quot;:&quot;SRV-127&quot;,&quot;name&quot;:&quot;SRV-139&quot;,&quot;value&quot;:83,&quot;text&quot;:&quot;SRV-127&quot;,&quot;statusClass&quot;:&quot;utrow opmToolTipDesc severity_1&quot;,&quot;volumeTxt&quot;:&quot;&quot;,&quot;suffixText&quot;:&quot;&quot;,&quot;tooltipData&quot;:&quot;{\&quot;Name\&quot;:\&quot;SRV-127\&quot;,\&quot;Value\&quot;:\&quot;83\&quot;}&quot;},1509,{&quot;criticalValue&quot;:80,&quot;attentionValue&quot;:60});" data-bindattr-13024="13024">SRV-127</div>
+				</div>
+			<div class="grid-col">
+					<div>83</div>
+			</div>
+			<div class="grid-col">
+					<div>83</div>
+			</div>
+			<div class="grid-col">
+				<div class="severity-container">
+					<div>
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-127&quot;,&quot;Value&quot;:&quot;83&quot;}" data-bindattr-13018="13018" class="utrow opmToolTipDesc severity_1" data-bindattr-13019="13019" data-value="83" data-bindattr-13020="13020" style="width: 83%;"></div>
+					</div>
+					<span style="" data-bindattr-13021="13021">83</span>
+				</div>
+			</div>
+		</div>
+		<div class="grid-row border-bottom border-color mb-xs pb-xs">
+				<div class="grid-col">
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-106&quot;,&quot;Value&quot;:&quot;82&quot;}" data-bindattr-13033="13033" class="utrow cursorPointer opmToolTipDesc" onclick="opm_topnLinkClickEvent(&quot;widget.name.topnmem&quot;,&quot;SRV-307&quot;,{&quot;min&quot;:&quot;82&quot;,&quot;max&quot;:&quot;82&quot;,&quot;displayName&quot;:&quot;SRV-106&quot;,&quot;name&quot;:&quot;SRV-307&quot;,&quot;value&quot;:82,&quot;text&quot;:&quot;SRV-106&quot;,&quot;statusClass&quot;:&quot;utrow opmToolTipDesc severity_1&quot;,&quot;volumeTxt&quot;:&quot;&quot;,&quot;suffixText&quot;:&quot;&quot;,&quot;tooltipData&quot;:&quot;{\&quot;Name\&quot;:\&quot;SRV-106\&quot;,\&quot;Value\&quot;:\&quot;82\&quot;}&quot;},1509,{&quot;criticalValue&quot;:80,&quot;attentionValue&quot;:60});" data-bindattr-13034="13034">SRV-106</div>
+				</div>
+			<div class="grid-col">
+					<div>82</div>
+			</div>
+			<div class="grid-col">
+					<div>82</div>
+			</div>
+			<div class="grid-col">
+				<div class="severity-container">
+					<div>
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-106&quot;,&quot;Value&quot;:&quot;82&quot;}" data-bindattr-13028="13028" class="utrow opmToolTipDesc severity_1" data-bindattr-13029="13029" data-value="82" data-bindattr-13030="13030" style="width: 82%;"></div>
+					</div>
+					<span style="" data-bindattr-13031="13031">82</span>
+				</div>
+			</div>
+		</div>
+		<div class="grid-row border-bottom border-color mb-xs pb-xs">
+				<div class="grid-col">
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-134&quot;,&quot;Value&quot;:&quot;80&quot;}" data-bindattr-13043="13043" class="utrow cursorPointer opmToolTipDesc" onclick="opm_topnLinkClickEvent(&quot;widget.name.topnmem&quot;,&quot;SRV-308&quot;,{&quot;min&quot;:&quot;80&quot;,&quot;max&quot;:&quot;80&quot;,&quot;displayName&quot;:&quot;SRV-134&quot;,&quot;name&quot;:&quot;SRV-308&quot;,&quot;value&quot;:80,&quot;text&quot;:&quot;SRV-134&quot;,&quot;statusClass&quot;:&quot;utrow opmToolTipDesc severity_1&quot;,&quot;volumeTxt&quot;:&quot;&quot;,&quot;suffixText&quot;:&quot;&quot;,&quot;tooltipData&quot;:&quot;{\&quot;Name\&quot;:\&quot;SRV-134\&quot;,\&quot;Value\&quot;:\&quot;80\&quot;}&quot;},1509,{&quot;criticalValue&quot;:80,&quot;attentionValue&quot;:60});" data-bindattr-13044="13044">SRV-134</div>
+				</div>
+			<div class="grid-col">
+					<div>80</div>
+			</div>
+			<div class="grid-col">
+					<div>80</div>
+			</div>
+			<div class="grid-col">
+				<div class="severity-container">
+					<div>
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-134&quot;,&quot;Value&quot;:&quot;80&quot;}" data-bindattr-13038="13038" class="utrow opmToolTipDesc severity_1" data-bindattr-13039="13039" data-value="80" data-bindattr-13040="13040" style="width: 80%;"></div>
+					</div>
+					<span style="" data-bindattr-13041="13041">80</span>
+				</div>
+			</div>
+		</div>
+		<div class="grid-row border-bottom border-color mb-xs pb-xs">
+				<div class="grid-col">
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-009&quot;,&quot;Value&quot;:&quot;79&quot;}" data-bindattr-13053="13053" class="utrow cursorPointer opmToolTipDesc" onclick="opm_topnLinkClickEvent(&quot;widget.name.topnmem&quot;,&quot;SRV-309&quot;,{&quot;min&quot;:&quot;79&quot;,&quot;max&quot;:&quot;79&quot;,&quot;displayName&quot;:&quot;SRV-009&quot;,&quot;name&quot;:&quot;SRV-309&quot;,&quot;value&quot;:79,&quot;text&quot;:&quot;SRV-009&quot;,&quot;statusClass&quot;:&quot;utrow opmToolTipDesc severity_3&quot;,&quot;volumeTxt&quot;:&quot;&quot;,&quot;suffixText&quot;:&quot;&quot;,&quot;tooltipData&quot;:&quot;{\&quot;Name\&quot;:\&quot;SRV-009\&quot;,\&quot;Value\&quot;:\&quot;79\&quot;}&quot;},1509,{&quot;criticalValue&quot;:80,&quot;attentionValue&quot;:60});" data-bindattr-13054="13054">SRV-009</div>
+				</div>
+			<div class="grid-col">
+					<div>79</div>
+			</div>
+			<div class="grid-col">
+					<div>79</div>
+			</div>
+			<div class="grid-col">
+				<div class="severity-container">
+					<div>
+						<div data-obj="{&quot;Name&quot;:&quot;SRV-009&quot;,&quot;Value&quot;:&quot;79&quot;}" data-bindattr-13048="13048" class="utrow opmToolTipDesc severity_3" data-bindattr-13049="13049" data-value="79" data-bindattr-13050="13050" style="width: 79%;"></div>
+					</div>
+					<span style="" data-bindattr-13051="13051">79</span>
+				</div>
+			</div>
+		</div>
+</div>
+</div>
+</div></div>
+		</div>
+	
