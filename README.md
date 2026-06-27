@@ -56,30 +56,31 @@ Sebuah bot RPA yang melakukan **semuanya secara otomatis** dalam hitungan menit:
 ```mermaid
 flowchart TD
     START([▶️ Main.xaml]) --> MENU{Input Dialog<br/>Pilih mode}
-    MENU -->|1. Grafana + OpManager| ALL
-    MENU -->|2. Grafana saja| GRAF
-    MENU -->|3. OpManager saja| OPM
-    MENU -->|4. Kirim WA saja| WA
+    MENU -->|1 · Grafana + OpManager| CLR
+    MENU -->|2 · Grafana saja 🧪| CLR
+    MENU -->|3 · OpManager saja 🧪| CLR
+    MENU -->|4 · WA saja ♻️ pakai data terakhir| WA
 
-    subgraph ALL [Mode Lengkap]
+    CLR[🧹 Hapus & buat ulang folder Data/] --> ALL
+
+    subgraph ALL [Ambil data berurutan — tiap modul: screenshot dulu → lalu API → tulis ke notepad]
       direction TB
-      GRAF[📊 Modul Grafana]
-      OPM[🖥️ Modul OpManager]
-      PRTG[🌐 Modul PRTG]
+      OPM[🖥️ OpManager] --> PRTG[🌐 PRTG] --> GRAF[📊 Grafana]
     end
 
+    OPM  -.->|FetchOpman.txt| F[(Data/*.txt)]
+    PRTG -.->|PRTG_Report.txt| F
+    GRAF -.->|FetchData.txt| F
     GRAF --> WA
-    OPM --> WA
-    PRTG --> WA
-    WA[📲 WA.xaml<br/>Kirim ke WhatsApp]
 
-    GRAF -.menghasilkan.-> TXT1[(Data/FetchData.txt)]
-    OPM  -.menghasilkan.-> TXT2[(Data/FetchOpman.txt)]
-    PRTG -.menghasilkan.-> TXT3[(Data/PRTG_Report.txt)]
-    TXT1 & TXT2 & TXT3 --> WA
+    F --> WA
+    MAP[(🗂️ Mapping.xlsx)] -.->|atur urutan gambar/caption| WA
+    WA[📲 WA.xaml<br/>Kirim teks + screenshot ke WhatsApp]
 ```
 
-**Pola desain:** orchestrator (`Main.xaml`) memanggil 3 modul independen. Tiap modul menulis hasilnya ke file teks di folder `Data/`. Modul pengirim (`WA.xaml`) membaca ketiga file itu, menggabungkannya dengan mapping caption dari `Mapping.xlsx`, lalu mengirim ke WhatsApp. **Modular & loosely-coupled** — tiap modul bisa dijalankan & diuji sendiri.
+**Pola desain:** orchestrator (`Main.xaml`) — setelah mode dipilih — **menghapus & membuat ulang folder `Data/`** (mode 1/2/3), lalu memanggil modul secara **berurutan: OpManager → PRTG → Grafana**. Tiap modul **screenshot dashboard dulu, baru ambil data via API**, dan menulis hasilnya ke file teks di `Data/`. Terakhir `WA.xaml` membaca ketiga file + `Mapping.xlsx` (penentu **urutan gambar & caption** mana yang dikirim) lalu mengirim ke WhatsApp.
+
+Mode lain dipakai praktis di lapangan: `2` (Grafana saja) & `3` (OpManager saja) untuk **testing per-modul**, sedangkan `4` langsung kirim WA memakai **data hasil run terakhir** — berguna kalau pengiriman sebelumnya keburu error. **Modular & loosely-coupled** — tiap modul bisa dijalankan & diuji sendiri.
 
 ---
 
@@ -89,25 +90,26 @@ flowchart TD
 sequenceDiagram
     participant U as User
     participant M as Main.xaml
-    participant G as Modul Grafana
     participant O as Modul OpManager
     participant P as Modul PRTG
+    participant G as Modul Grafana
     participant F as Data/*.txt
     participant W as WA.xaml
     participant WA as WhatsApp
 
-    U->>M: Pilih mode (1-4)
-    M->>G: Invoke
-    G->>G: HTTP API → Prometheus → deteksi anomali
+    U->>M: Pilih mode (1–4)
+    Note over M: Mode 1/2/3 → hapus & buat ulang folder Data/
+    M->>O: Invoke (mode 1 & 3)
+    O->>O: Screenshot dashboard → REST API widget → parsing
+    O->>F: Tulis FetchOpman.txt + screenshot
+    M->>P: Invoke (mode 1)
+    P->>P: Screenshot → baca map SDWAN (Up/Down/Paused)
+    P->>F: Tulis PRTG_Report.txt + screenshot
+    M->>G: Invoke (mode 1 & 2)
+    G->>G: Screenshot → HTTP API Prometheus → deteksi anomali
     G->>F: Tulis FetchData.txt + screenshot
-    M->>O: Invoke
-    O->>O: REST API widget + screenshot
-    O->>F: Tulis FetchOpman.txt
-    M->>P: Invoke
-    P->>P: Baca map SDWAN (Up/Down/Paused)
-    P->>F: Tulis PRTG_Report.txt
-    M->>W: Invoke
-    W->>F: Baca ketiga file + Mapping.xlsx
+    M->>W: Invoke (otomatis di akhir, atau mode 4 langsung)
+    W->>F: Baca *.txt + Mapping.xlsx (urutan gambar & caption)
     W->>WA: Kirim teks + gambar berurutan
     WA-->>U: ✅ Laporan terkirim
 ```
@@ -214,12 +216,14 @@ Teknik kunci: **UI Automation** pada elemen SVG map, agregasi status, **String.F
 2. Jalankan `Main.xaml`.
 3. Pilih mode pada Input Dialog:
 
-   | Pilihan | Aksi |
-   |:--:|---|
-   | `1` | Grafana + OpManager (+ kirim WA) |
-   | `2` | Grafana saja |
-   | `3` | OpManager saja |
-   | `4` | Kirim WhatsApp saja (pakai data terakhir) |
+   | Pilihan | Aksi | Catatan |
+   |:--:|---|---|
+   | `1` | OpManager → PRTG → Grafana → kirim WA | alur lengkap produksi |
+   | `2` | Grafana saja | untuk testing per-modul |
+   | `3` | OpManager saja | untuk testing per-modul |
+   | `4` | Kirim WhatsApp saja (pakai data hasil run terakhir) | jaga-jaga kalau pengiriman sebelumnya error |
+
+   > ℹ️ Mode `1`/`2`/`3` **menghapus & membuat ulang folder `Data/`** dulu sebelum mengambil data, sedangkan mode `4` memakai isi `Data/` yang sudah ada. Di dalam `Main.xaml` juga ada cabang `5` (PRTG saja) yang dipakai internal untuk testing dan **tidak ditampilkan** di menu.
 
 ### 🔧 Nilai dummy yang perlu diganti untuk produksi
 | Variabel | Nilai dummy saat ini |
